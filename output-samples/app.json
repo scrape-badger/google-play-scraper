@@ -1,0 +1,661 @@
+{
+  "app_id": "com.spotify.music",
+  "title": "Spotify: Music and Podcasts",
+  "url": "https://play.google.com/store/apps/details?id=com.spotify.music",
+  "description": "With the Spotify music and podcast app, you can play millions of songs, albums and original podcasts for free. We have even added audiobooks, so you can enjoy thousands of stories wherever you are!<br><br>Stream music and podcasts, listen to audiobooks, discover albums, playlists or even single songs for free on your mobile or tablet. Subscribe to Spotify Premium to download and listen offline wherever you are.<br><br>Spotify gives you access to a world of free music, curated playlists, artists, and podcasts you love. Discover podcasts, new music, top songs or listen to your favorite artists and albums.<br><br>WHY SPOTIFY FOR MUSIC AND PODCASTS?<br>• Listen to over 80 million songs and 4 million podcasts (and counting)<br>• Enjoy over 300,000 newly added audiobook titles<br>• Discover new music, albums, playlists and original podcasts.<br>• Search for your favorite song or artist by typing a lyric<br>• Enjoy amazing sound quality on music and podcasts across all devices.<br>• Create and share your own music playlists to suit your mood or discover other playlists you might like.<br>• Listen to daily music mixes made just for you.<br>• Explore top songs from different genres, countries or decades.<br>• Subscribe to your favourite podcasts so that you never miss an episode, then curate your very own podcast library.<br>• Bookmark individual podcasts into Playlists<br>• Listen to music and podcasts on your mobile, tablet, desktop, PlayStation, Chromecast, TV, Wear OS or wearable device.<br><br>Listen and discover the latest music from artists like;<br>• Bad Bunny<br>• Billie Eilish<br>• Renzo Pianciola<br>• The Temper Trap<br>• Harry Styles<br><br>Listen to your favorite music artists all day every day via the Popular Radio playlist feature. Here are just some of the artists we’ve already curated;<br>• Taylor Swift<br>• Drake<br>• Eminem<br>• Coldplay<br>• Paolo Nutini<br>• Fleetwood Mac<br><br>Listen to over 40 category genres - New Releases, Charts, Live Events, Made for You, At Home, Only You, Summer, Pop, Workout, Hip-Hop, Mood, Party, Pride, Dance/Electronic, Alternative, Indie, Equal, Wellness, Rock, Frequency, R&amp;B, Disney,, Throwback, Radar, Chill, Sleep, In the car, Kids &amp; Family, Caribbean, Classical, Romance, Jazz, Instrumental, Afro, Christian and Gospel and Country.<br><br>Listen to popular and exclusive podcasts like;<br>• The Joe Rogan Experience<br>• Modern Wisdom<br>• 2 Bears, 1 Cave with Tom Segura and Bert Kreischer<br>• Call Her Daddy and Crime Junkie<br><br>Search, discover and play music, podcasts and audiobooks from all over the world for free, anywhere, anytime or create your own music playlists with the latest songs to suit your mood.<br><br>WHY GO PREMIUM?<br>• Listen to albums and playlists without ad breaks.<br>• Download and listen to music and podcasts offline, wherever you are.<br>• Jump back in and listen to your top songs with on-demand playback.<br>• Choose from 4 subscription options – Individual, Duo, Family, Student. There’s no commitment and you can cancel any time<br><br>Audiobooks in Premium currently available in Australia, the UK &amp; the US. Discover 250,000+ titles, 15 hours/month of available listening for Premium Individual subscribers and Duo &amp; Family plan managers.<br><br>Experience Spotify on your Wear OS device:<br>• Enjoy your favourite music and podcasts without having your phone around.<br>• Control playback on your phone or any of your Spotify compatible devices.<br>• Download your favourite content for offline listening on the go (Premium only).<br>• Get instant access to Spotify with our Tiles and Complications.<br><br>Please note: This app features Nielsen’s audience measurement software which will allow you to contribute to market research, such as Nielsen’s Audio Measurement. If you don&#39;t want to participate, you can opt-out within the app settings. To learn more about our digital audience measurement products and your choices in regard to them, please visit https://www.nielsen.com/digitalprivacy for more information.",
+  "summary": "Listen to songs, play podcasts, create playlists and discover music you'll love",
+  "developer": {
+    "name": "Spotify AB",
+    "developer_id": "6523013212965523194",
+    "url": "https://play.google.com/store/apps/developer?id=Spotify+AB",
+    "email": "support@spotify.com",
+    "website": "https://www.spotify.com",
+    "address": "Regeringsgatan 19\n111 53 Stockholm\nSweden",
+    "phone": "+46 10 334 03 65",
+    "legal_name": "Spotify AB",
+    "legal_email": "support@spotify.com"
+  },
+  "score": 4.348994,
+  "score_text": "4.3",
+  "ratings": 36709370,
+  "reviews": 1859857,
+  "histogram": {
+    "one_star": 3737103,
+    "two_star": 1071540,
+    "three_star": 1314166,
+    "four_star": 3106619,
+    "five_star": 27479918
+  },
+  "installs": "1,000,000,000+",
+  "installs_short": "1B+",
+  "min_installs": 1000000000,
+  "max_installs": 3213212331,
+  "chart_rank": {
+    "rank": "#1",
+    "chart": "top free music & audio"
+  },
+  "price": {
+    "price": 0.0,
+    "currency": "USD",
+    "price_text": "Free",
+    "is_free": true
+  },
+  "offers_iap": true,
+  "iap_range": "$4.99 - $203.88 per item",
+  "contains_ads": true,
+  "ad_supported": true,
+  "genre": "Music & Audio",
+  "genre_id": "MUSIC_AND_AUDIO",
+  "genre_url": "https://play.google.com/store/apps/category/MUSIC_AND_AUDIO",
+  "content_rating": "Teen",
+  "content_rating_description": "In-App Purchases",
+  "icon": "https://play-lh.googleusercontent.com/IzQgYCcnCFCD08GR-3bdtcT8xzOvrNkC84avGT5CwTX2VIqmTmKKJcP_Cd4JoBOdmCMlTndlOzV6hrthg2fOWA",
+  "header_image": "https://play-lh.googleusercontent.com/WdedaGD6EAXZgy88wZM97aIcenQ5Cqzu_IUWBMMalkZmVe2lhv_3YqIUh-6pFqLv27kZ44cQX3qxyZTXHH-S91Q",
+  "screenshots": [
+    "https://play-lh.googleusercontent.com/c1jnjL-9CIFlwlTMX3xNyeo8aEH39sNuC5zpTHhfW8keGxQE3TBMRX9Rm3VqM3E03Cyl9AqtnxuKvxJpcW0WCA",
+    "https://play-lh.googleusercontent.com/YxWsaNLSEBvLh04geMOADhSq6Ln5LmRrpa51ixZ7YkcEwmPQ-wdtnvoZDjVAgufbi2et0IlTVDAsvCCmlsJYnNA",
+    "https://play-lh.googleusercontent.com/RevDecVUzkc8iYhVazBoXb0O0Amy3_w6MNzzABHyAlyZjEYBq3xl-UxuxL5PGB6xTZpuxV7tET3pg1rp6weFWAY",
+    "https://play-lh.googleusercontent.com/o4GBjJkhX0aE6QZDjdmRdVSYGXD-EEUNfYLlYQOfiC09R86c70SksCNZClD-0J1tjcsrDNANXgr9j82-tGwiBnA",
+    "https://play-lh.googleusercontent.com/PnLpSasGIxb9p-GCF_gIHS7FLVJBnMnCdDJMUwoJqgZTTjdscWnwocpsFLwxgmMMAFAKNGpq6D4DwPiIGBdE",
+    "https://play-lh.googleusercontent.com/nfi3oYwz9v8txSh8DaIzbYHRhWL2I5MN47FXvxafzkGr07hHO2jmq1eJpyxBQKw-Glvyd26k0ZATUtimY47l",
+    "https://play-lh.googleusercontent.com/DSWD_ylthwJpFnDHsZ4gjBwLdEOQg7XdlgRcAhQY6nlOpRRDQPDaBCexHBkDFZ4b6P569T2VPR0wfOhtA5SOVA",
+    "https://play-lh.googleusercontent.com/r_1r6j6Vkqf8646-Rm80mZ8WEBvptekZpTar-31SxVwyOr5VHQcGYWLVKry1L3csHm71SUQdtDMkVgz1S1Kl",
+    "https://play-lh.googleusercontent.com/woHezfX1sXXqfmd6wopeoBM-PfDHDxHL9qBmOsNAR1XcqHI1EykpX7KjJE1tRjx7HCBqKHvmcngqtpRodZZFkw",
+    "https://play-lh.googleusercontent.com/WJrK-Iorpkb7z9PyGRAvd3f0pDIgcawFZLdPrNBqWq3e9baO18btGYGWdcVe2zvSW6uhuvxTra3AXaCntFf4gVc",
+    "https://play-lh.googleusercontent.com/xCHklLau6-IDJyGtCPuEudcmZV3E1ICvoxk4tDeStIEIS1ESH3IlwbMlbqTU5C8IdPbtlKv-fvB5Pdq_psfI",
+    "https://play-lh.googleusercontent.com/IotA2RUJRvflMv0OiWuAIuRO0k-iXTLMEX2pHoCqDyKYTNmXmG0fTZfdVXTvmguRbBbfR3nquAs-ksRFzL7Drvk",
+    "https://play-lh.googleusercontent.com/0t8oRKkR56JkNrYT38R25pZSy1ybphAYwUpSlq1q6oIDglOt9yU6_NGoOQxx3x5Q2DQ3Bo46G-6Ra7PEYRrC",
+    "https://play-lh.googleusercontent.com/kWI6q37aMtaJDEAMC8J0owyF0rlT8C21RbONb2aAbAHfof8QM3V8y0z24ouuXF4Q_AuG9wx70mBTO5eMzYCg",
+    "https://play-lh.googleusercontent.com/UfxShy5p49w2nxIek6SWpJzILEOckyx6A2w9PWd8SLDgMjanV300YUdq3vGKf0bm0L7mUORUW_SJDrzR3a8oj7I",
+    "https://play-lh.googleusercontent.com/woHezfX1sXXqfmd6wopeoBM-PfDHDxHL9qBmOsNAR1XcqHI1EykpX7KjJE1tRjx7HCBqKHvmcngqtpRodZZFkw",
+    "https://play-lh.googleusercontent.com/WJrK-Iorpkb7z9PyGRAvd3f0pDIgcawFZLdPrNBqWq3e9baO18btGYGWdcVe2zvSW6uhuvxTra3AXaCntFf4gVc",
+    "https://play-lh.googleusercontent.com/xCHklLau6-IDJyGtCPuEudcmZV3E1ICvoxk4tDeStIEIS1ESH3IlwbMlbqTU5C8IdPbtlKv-fvB5Pdq_psfI",
+    "https://play-lh.googleusercontent.com/IotA2RUJRvflMv0OiWuAIuRO0k-iXTLMEX2pHoCqDyKYTNmXmG0fTZfdVXTvmguRbBbfR3nquAs-ksRFzL7Drvk",
+    "https://play-lh.googleusercontent.com/0t8oRKkR56JkNrYT38R25pZSy1ybphAYwUpSlq1q6oIDglOt9yU6_NGoOQxx3x5Q2DQ3Bo46G-6Ra7PEYRrC",
+    "https://play-lh.googleusercontent.com/kWI6q37aMtaJDEAMC8J0owyF0rlT8C21RbONb2aAbAHfof8QM3V8y0z24ouuXF4Q_AuG9wx70mBTO5eMzYCg",
+    "https://play-lh.googleusercontent.com/UfxShy5p49w2nxIek6SWpJzILEOckyx6A2w9PWd8SLDgMjanV300YUdq3vGKf0bm0L7mUORUW_SJDrzR3a8oj7I",
+    "https://play-lh.googleusercontent.com/Wk6tAHLLyHES0pMfBjNb8pLjU4HS953IPbmk2Uxzx0bXt-rIdHTP0rnwwuXy6Uo2OD-y5fRz5qVNx6FoUME9PQ",
+    "https://play-lh.googleusercontent.com/8NSGnUGT_KYe9KK-CYOjvBLHheA410QZXPWxan5IHzrzlHDHwLceWKVRPzsgXwFET13w3esnNyl9ReEna7iwgQ",
+    "https://play-lh.googleusercontent.com/KIr7s9H-agB_9nkD9MRtdUnjVPEyoZhfJOS0sd75r3ER4M38hN13VsVV5UEJLVmsnMrOZKSTzqvCzAgLMiz8zDQ",
+    "https://play-lh.googleusercontent.com/ejL_WKHac3NVb1_jcWLuIFlRcgJYHwiXXwfOc-K7jEuj4ymzDTbeU-nB0FUUgG7Vt8fUeSog1m6VJJ9GUtmb1g",
+    "https://play-lh.googleusercontent.com/aa6cWwbCH64dUgwDzQ9du74gSmF1U7eEfDTb-OFpO8BiLKoUiWrGJKLKqjomD_ELkXxBaA9dQ8y0KBQ-mAvg61k",
+    "https://play-lh.googleusercontent.com/qV-df-bKI2V5Hd95Or7-OovQ9_8xFd4r6Bxp-p1vAofQgVJPOae0oSqrmKLonAYmXxdPnGeY4FPzRgwotQaTtwc",
+    "https://play-lh.googleusercontent.com/IPjkw7JybGPr6gYAtZP1WxVPKorbDDwbec_Hjx1oEgG35n3oFY-ZChmIeFky23WZqqG35I19jFVO2WrgKAzQog",
+    "https://play-lh.googleusercontent.com/2qxMsl8_c57jDsrpFXza6gHH2c8WaSuMN4jV72ODhoIIKVaFkJUxGIrK0X9Y1vE4ALwRcJCYpn8YThzqaloB",
+    "https://play-lh.googleusercontent.com/khrxpvoLonWHB0iw2JJ3fEtwOFtDbCz-OW_cLlfIyxOvGqE5BHYqUIt1FBje9wzOROblT8dXzZg31EUTlEJc3g",
+    "https://play-lh.googleusercontent.com/SuCacwI-2qHDLchSKr4YgfoMaV0MN-YZIER5oRUMr3N18cFG7tpwzXJP6g4a9zNjEvlzzVcrUTu38CAixnu6e9o",
+    "https://play-lh.googleusercontent.com/vYGAkF6bZttlk0expjP_lNdCOKTmxclSlB3fZpMVuNmRqyXMnspONC6Nbbh00Y4h4m53iW0fWqq-O_QedvDWTA",
+    "https://play-lh.googleusercontent.com/vOg8sZ_E29vDX6svQLkO7UkdgRy_uGKYPxHDv4Zq48hLyk0uTINhNLaFBDM4iLS4W_-7HAHNwI7-uzXchLKpWg",
+    "https://play-lh.googleusercontent.com/jBERM7-CQGNttU6W2LzATGorlCsUOehoaLLIRB9pIxra5AL_9pt1-4SdtLOu-8LS0iaxFJCK8YBUjtVLIGevrA",
+    "https://play-lh.googleusercontent.com/dKMr_voL4EYbDYRYv4KhblhBV5G5oQkYGcl8PE_fWme7_NK8IKrO_WOkfqDwWiIa5I1DqRU-EmJPBM6D95IhTQ",
+    "https://play-lh.googleusercontent.com/nXKWr0biauT9hu5r0r9BJl-UySoOI820hf3J-ogOOj_MODMG3bm2LP6zy0u0KkgPnHjOG-eCUrUrLUXQ_GQLuw",
+    "https://play-lh.googleusercontent.com/pyytwo_mUzXed9QtCokKPPAZE3u6lAOUbVusQC-4r9gfUIIpwHpYGY5zpYATTSdNRZMeMAGuahhrl8rEfkpy",
+    "https://play-lh.googleusercontent.com/Kdo3VlQj5sGcqcmRWRhUGkgRCEfkD2dfFCxnms88Hkqvy74Ui7HRJAPnWzc4gkWUtYy1KNa9W7ljdOlr4Gxm",
+    "https://play-lh.googleusercontent.com/wOXh8MBLi3ef0SSfbeCTGWp4FhtbkcGVDb7Ku_LRk3HoqEAdrcmCEueiaXII1NbP77OBkUGuT5ApVyz_TkaAkw"
+  ],
+  "video": null,
+  "video_image": null,
+  "released": "May 27, 2014",
+  "released_utc": 1401196337.0,
+  "released_at": "2014-05-27T13:12:17Z",
+  "updated_utc": 1796031576.0,
+  "updated_at": "2026-11-30T09:39:36Z",
+  "version": null,
+  "android_version": null,
+  "android_version_text": null,
+  "recent_changes": "We’re always making changes and improvements to Spotify. To make sure you don’t miss a thing, just keep your Updates turned on.",
+  "privacy_policy": "https://www.spotify.com/legal/privacy-policy/",
+  "data_safety": [
+    {
+      "title": "This app may share these data types with third parties",
+      "description": "Personal info and Device or other IDs"
+    },
+    {
+      "title": "This app may collect these data types",
+      "description": "Location, Personal info and 7 others"
+    },
+    {
+      "title": "Data is encrypted in transit",
+      "description": null
+    },
+    {
+      "title": "You can request that data be deleted",
+      "description": null
+    }
+  ],
+  "permissions": [
+    {
+      "group": "Identity",
+      "icon_url": "https://play-lh.googleusercontent.com/AUs-Fih7eEfuhp-4lYGGK65UvYQ2K6qaKi0dRUipSmiac-QL94IbT-XylwOgMoaYBDLuGOz1l5Yn_K6z1NM",
+      "permissions": [
+        "find accounts on the device"
+      ]
+    },
+    {
+      "group": "Contacts",
+      "icon_url": "https://play-lh.googleusercontent.com/c5fJsmDZCeHY1tZmeGXL12sHi8herULd72A_egjaAHylmgM-4gLiw4CuDJSzNnK5q8yxAAy4RyxtkdYzcg",
+      "permissions": [
+        "find accounts on the device"
+      ]
+    },
+    {
+      "group": "Location",
+      "icon_url": "https://play-lh.googleusercontent.com/4rkEm_eN4F8lAtqf1avrqAQ49_IjMjRduxI5szmftCXmKzSaLsNScjM5DSGQp2qtI5R_fqj8j7aJi_G3dg",
+      "permissions": [
+        "approximate location (network-based)",
+        "precise location (GPS and network-based)"
+      ]
+    },
+    {
+      "group": "Phone",
+      "icon_url": "https://play-lh.googleusercontent.com/QDYtvjtZon4TYi4-wkvfIqszmmJL258051XdtozjpIZVH-8zVoay1oBS9vw7lzDYYaDz48AzxmOY040lNqc",
+      "permissions": [
+        "read phone status and identity"
+      ]
+    },
+    {
+      "group": "Photos/Media/Files",
+      "icon_url": "https://play-lh.googleusercontent.com/pHtIujPWxciAZcfYSwlrGGq14Z984rKLMgcm9RPATLiOlbrWy-tVlelEWgED7gpktgcD1tZizVeHiO5fkw",
+      "permissions": [
+        "read the contents of your USB storage",
+        "modify or delete the contents of your USB storage"
+      ]
+    },
+    {
+      "group": "Storage",
+      "icon_url": "https://play-lh.googleusercontent.com/aWNKQedLTpw6u6yyMjQObmuoKu67A1czWnIcvID86oAmMT02r5mNdRn6l9ZN2t2MIyH6tNy-01v7ukeQ",
+      "permissions": [
+        "read the contents of your USB storage",
+        "modify or delete the contents of your USB storage"
+      ]
+    },
+    {
+      "group": "Camera",
+      "icon_url": "https://play-lh.googleusercontent.com/xbP_oGuJ21iG29iVh0p-UIZPzi_fYj8PMYiqDd9-LvaZ_a1tRcwp0I2-arfXvgX9YtfZTTaqwcLRWPNQM_c",
+      "permissions": [
+        "take pictures and videos"
+      ]
+    },
+    {
+      "group": "Microphone",
+      "icon_url": "https://play-lh.googleusercontent.com/daUjqbSOr2QpaqXS2HQbNzYzzqN2yWGzM_7AZxwFaWLT7_kIhX95HKi_HSpjeeQDOmFMENZxJqblbu_4qg",
+      "permissions": [
+        "record audio"
+      ]
+    },
+    {
+      "group": "Wi-Fi connection information",
+      "icon_url": "https://play-lh.googleusercontent.com/U-_SG8pHTsqU_IyZTGQRkVMdLaAUeq1OnKGrB06KHF1z7vkkIQK3iF0HcbfTe1RnGlh-ajnZkbphl2W3Gdk",
+      "permissions": [
+        "view Wi-Fi connections"
+      ]
+    },
+    {
+      "group": "Device ID & call information",
+      "icon_url": "https://play-lh.googleusercontent.com/l2htRLV5Mt-RZ6nroJCXy3OF_CqdntOsEetnLEjH1wC-WJWV00R5orcBWj0NMFKJVEQU6JhPYRBCKnj3_Q",
+      "permissions": [
+        "read phone status and identity"
+      ]
+    },
+    {
+      "group": "Other",
+      "icon_url": "https://play-lh.googleusercontent.com/pkKXoPl5q7n8T0s7KREtdvUZn1PLRgx-Ox0t4tkO8af4JpgGbyAxLBTsvEKKBCjwBACQsZisSYNmHPGbBA",
+      "permissions": [
+        "view network connections",
+        "pair with Bluetooth devices",
+        "access Bluetooth settings",
+        "send sticky broadcast",
+        "change network connectivity",
+        "allow Wi-Fi Multicast reception",
+        "full network access",
+        "change your audio settings",
+        "control Near Field Communication",
+        "run at startup",
+        "use accounts on the device",
+        "control vibration",
+        "prevent device from sleeping",
+        "install shortcuts",
+        "read Google service configuration",
+        "read TV channel/program information",
+        "write TV channel/program information",
+        "receive data from Internet"
+      ]
+    }
+  ],
+  "similar_apps_url": "https://play.google.com/store/apps/collection/cluster?gsr=SmZqLEpoTElUK2pCdkJERGpRdUNmZjFNNXBvKzNKVHlGLzRlZjh6b29lRTRXcVk9sgIyChUKEWNvbS5zcG90aWZ5Lm11c2ljEAcSFwgBEhM2NTIzMDEzMjEyOTY1NTIzMTk0GACwEgA%3D:S:ANO1ljKaD_EbtY4xArGjIThZD7bsC14J5A",
+  "similar_apps": [
+    {
+      "app_id": "com.spotify.tv.android",
+      "title": "Spotify: Music & Podcasts",
+      "developer": "Spotify AB",
+      "summary": null,
+      "description": "Turn on the TV, turn up the moment and listen to music and podcasts for free.<br>Spotify on Android TV unlocks your living room. Whether you&#39;re hosting friends, zoning out after work, or soundtracking your Saturday, we&#39;ve got the songs, podcasts, and video podcasts to match the vibe.<br>Stream instantly from your TV, or use your phone to control the show without interrupting playback. With Premium you can host a Jam and let your friends queue up their favorites.<br>With Spotify on Android TV, you can:<br>• Stream millions of songs and curated playlists<br>• Enjoy podcasts and video podcasts<br>• Sing along with on-screen lyrics (where available)<br>• Host a Jam and let your friends queue music on your TV (Premium only)<br>• Control playback with your TV remote or Spotify Connect<br>• Enjoy ad-free music listening and enhanced audio with Spotify Premium<br>On supported devices, ask Google Assistant to open Spotify or play a song hands-free.<br>Whether you&#39;re hosting, relaxing, or exploring something new, Spotify turns your TV into a rich hub for music, podcasts, and video podcasts.<br>Some features require Spotify Premium. Availability of videos or other features may vary by region or TV model.<br>This app will display your recent Spotify podcast episodes on your TV for you to resume (supporting devices only).",
+      "icon": "https://play-lh.googleusercontent.com/7ghCqs4kKYrQpTECddnejlSeAXgpdiiKlIghuDR869MpF5msXdPsd3gqjC6lstD_NfJkmP0LAUJTty7UACcrLw",
+      "header_image": "https://play-lh.googleusercontent.com/_V0tSov5prIWMzA917H4XRv87uUmMzKb6muYvVNrQCTceqjBP6T_QfVMqhRB5VZoa922a5e9hFN2RHrENBDB",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/B1ixfW5XXLz-fP8lSz0IhlQJQjI-sPc-NdU2r0N1JPjVvAOrYY7mdokYJtpb7WuKLm40Jz2tM2kJ8v1C8R133jA",
+        "https://play-lh.googleusercontent.com/9TqV1xquupMIlTnBnzE1SpmMtSTeStmXtNPSgl_oLmi1TnYD3wDu2dKQiUkJLb--Ah-gRwzimI41J-NSssWVIQ",
+        "https://play-lh.googleusercontent.com/gvX5YR6MjwFDN9ITd2QyzYuvFu5_CHwtRK1Q8zPYHkCfq4FF1-d_1fLleBjbh7XrmPunUS584UqEi3YwWUek",
+        "https://play-lh.googleusercontent.com/txvRPW2oCFFMlpuXVvhRHfP9qCkJg0DWJwthc_XDecdLQfCSfn_1MWW0vOnoGLYTmqWAxMI74yoR0BZd4Aapig",
+        "https://play-lh.googleusercontent.com/gvX5YR6MjwFDN9ITd2QyzYuvFu5_CHwtRK1Q8zPYHkCfq4FF1-d_1fLleBjbh7XrmPunUS584UqEi3YwWUek",
+        "https://play-lh.googleusercontent.com/txvRPW2oCFFMlpuXVvhRHfP9qCkJg0DWJwthc_XDecdLQfCSfn_1MWW0vOnoGLYTmqWAxMI74yoR0BZd4Aapig",
+        "https://play-lh.googleusercontent.com/MW2bK1zb41G8mFOH6eLDjVaDlMCNJBSHqa_h3bWWo1PFz_Tj82FjWXaesPBOK0cU-Gwcxy51VOvip0R0DbEN9Q",
+        "https://play-lh.googleusercontent.com/vbaAoDP4v3mqMRb-VpjUbz26yh_gjDOjVpTJJLYrX70MswennqtU-c33fT182E54tflGb85c43_YE6ntU4Ut",
+        "https://play-lh.googleusercontent.com/KeffqcnXJrbL4sdJulyOE0BG0rYDXtNZdnKVmSJ08qcfpniBX7PFHy3eUjJwxeN1pcwcI-wXN8iOzN_0s5NiBQ",
+        "https://play-lh.googleusercontent.com/u5k2J-hmROVRS95aCFW6y1YyywcyjnyGtlN_JtgBP6iT7Q3_W6vKSB2s3J4HChVvh-wAYpY8ZNvbdTrwiGy5_78",
+        "https://play-lh.googleusercontent.com/s25hCiJj9CVtFGT54f04EJW-zhb8c3ZWSoAwChhoV_zLWs4zY88RQwVo-NcJAFG5Pl65xXkdQLEEa3EyHE7mig",
+        "https://play-lh.googleusercontent.com/-oR45B--9iqOiZjQoPqtkkmLQW0aJfh7rIBn2M9mihLF-WlWhUDS3LivKtZYhVp3qqa0t8ooy8mJ2W_VaBA7KeA"
+      ],
+      "score": 3.8955224,
+      "score_text": "3.9",
+      "installs": "100,000,000+",
+      "genre": "Music & Audio",
+      "content_rating": "Teen",
+      "price": {
+        "price": 0.0,
+        "currency": "USD",
+        "price_text": "Free",
+        "is_free": true
+      },
+      "url": "https://play.google.com/store/apps/details?id=com.spotify.tv.android"
+    },
+    {
+      "app_id": "com.spotify.s4a",
+      "title": "Spotify for Artists",
+      "developer": "Spotify AB",
+      "summary": null,
+      "description": "The official app from Spotify that helps artists like you to develop your fanbase, build your business, and create the world around your music.<br><br>Spotify for Artists gives you free tools to reach your goals on Spotify. Built for artists and their teams, Spotify for Artists lets you understand your audience, manage your artist profile, upload videos &amp; visuals, and celebrate new releases and milestones. With our app, you can make updates and see your stats from anywhere – in the studio, on tour, or when planning your next release.<br><br>With Spotify for Artists, you can:<br><br>• Understand who’s listening and where you’re being heard through your song, playlist, and audience insights.<br><br>• See a real-time count of how many listeners around the world are streaming your music at any moment.<br><br>• Celebrate your successes with real-time stats for new releases, updates when you’ve been added to a playlist, and follower milestones.<br><br>• Control your presence on Spotify by editing your profile, playlists, and Artist Pick.<br><br>• Showcase your creativity by adding a short looping visual to each of your tracks with Canvas.<br><br>• Easily switch between artists to keep track of your entire roster’s new releases, stats, and profiles.<br><br>• Learn the latest tips and tricks with access to our latest articles, product updates, and videos.<br><br>• Share feedback with us and get answers to your questions. We’re here to support you.<br><br>Connect with us:<br><br>Follow us on Instagram: https://www.instagram.com/spotifyforartists/<br>Follow us on X: https://twitter.com/spotifyartists<br>Follow us on TikTok: https://www.tiktok.com/@spotifyforartists<br>Follow us on LinkedIn: https://www.linkedin.com/showcase/spotify-for-artists/",
+      "icon": "https://play-lh.googleusercontent.com/wCwpVbMQLgoGMLyH8ouQUdWsq9W6-kpDPnwM-RteYiNQScIKE9h_Dzza8vCwMlQEzGkt90NqlkK_tygXlwWrwQ",
+      "header_image": "https://play-lh.googleusercontent.com/wDoc7lt-XsJsUqImwlF5sJLHajtV1l_jG5oueEZJdLxWNPG-jG_e2KlkXybb9rqKi342r4nHmW0FBsAJqW2yGDE",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/W4bW-g2qyxuQ5IIlyrupv64fnTbFTEuprdfnyiR7lsmasJlGHU1k4BY3YwPcd6OwH1k1j5mKwl3haCdwY6qQ",
+        "https://play-lh.googleusercontent.com/EkQ4lFS8p7Xf8kcCWjT9QCsxSUIN-mgQcm1DFICzrW_Qqfr9XU7RzL2_ZHvJSzpQED3hBFfnqkbH8gnwRZpT",
+        "https://play-lh.googleusercontent.com/oy3mp19xRL4jG0-Y584WuAtd1B-AQ3SYtD0h9C8qtVCFtNBkdx2zgGxJsaLm2L2tcPW0Fj_S0YPis_qkUGE5E-g",
+        "https://play-lh.googleusercontent.com/8OUdlGoANeiDuHZfyD-q_R3CuaFfTxX2T2q0q5SB4uF-Kq6cd7fn5yOlY2fJGJ6NmK2OyLQsZTl6X_mPzrM",
+        "https://play-lh.googleusercontent.com/Njev5wSbyyeINZG-jr4R8Sog4Ple88Pj0rcYSMYQnuB0BqswqRwc9zT4SnCHcCsQITmhowV1b5okUbQ_Ohkl8w",
+        "https://play-lh.googleusercontent.com/ptulCsX9nXMEF_eduk_wPAmqcwu4kiFXn0q1gWrm9K-6Nqi6CHUTkvmLqPiP4jhKDZsMizIcssm1wmO9fEYrg7s",
+        "https://play-lh.googleusercontent.com/N-b4QNgfhU0iKTSrm2gXrcb7mK7UioQeuJb10E3jcDTtEStWXvGjA36SKslj-R7zS7ZWDeBn81c1Z-tmR4QN4A",
+        "https://play-lh.googleusercontent.com/PZeeAjJitaoEfJW0BG1Ci_rQWtP30XmIij3aA32X4GFBfAMPr8DLnuH6q96BqH7YCYOMf6eK2okPiXmuczt-"
+      ],
+      "score": 3.5619266,
+      "score_text": "3.6",
+      "installs": "5,000,000+",
+      "genre": "Music & Audio",
+      "content_rating": "Teen",
+      "price": {
+        "price": 0.0,
+        "currency": "USD",
+        "price_text": "Free",
+        "is_free": true
+      },
+      "url": "https://play.google.com/store/apps/details?id=com.spotify.s4a"
+    },
+    {
+      "app_id": "fm.anchor.android",
+      "title": "Spotify for Creators",
+      "developer": "Spotify AB",
+      "summary": null,
+      "description": "The official app from Spotify that helps creators grow, monetize, and manage their podcast or video show. The Spotify for Creators app (formerly known as Spotify for Podcasters) allows you to host and distribute your podcast for free, use powerful tools to reach and engage new audiences, get paid for your content, and stand out to over 600 million Spotify users. Spotify for Creators is where podcasters and video creators can make meaningful connections with fans and monetize their content. Hosted somewhere else? You can still use our mobile app to manage your show on the go. <br><br>Fans come to Spotify to discover new podcasts. Tap into this audience by using Spotify for Creators to upload your episodes, connect with your fans, and check out your Spotify podcast analytics. With Spotify for Creators, podcast and video creators can: <br><br><b>Grow your community and connect with loyal fans</b><br>• Like and reply to your favorite fan comments <br>• Get real-time feedback by creating polls on your episodes, and more<br>• Grow your podcast with detailed insights about your show and your audience, and understand where they discover your show through impression analytics<br><br><b>Track and manage your show</b><br>• Get notifications to keep up with your show&#39;s activity, including fan interactions, trending episodes, when you hit the charts and other key milestones<br>• Track the performance of your latest episode and get detailed audience insights<br>• Manage multiple shows in one place, and easily switch between all of your shows from one account<br><br><b>Customize your show on Spotify</b><br>• No matter what kind of podcast or video content you’re creating, you’ll get powerful tools to help your show stand out on Spotify and beyond<br>• Draft, manage, and publish content seamlessly, regardless of where you are hosted<br>• Customize how your show and episodes appear on Spotify<br><br><b>Get free hosting and RSS distribution</b><br>• Host your podcast with Spotify for free<br>• Manage your podcast RSS feed and ensure your podcast audio content is distributed to all major listening platforms<br><br><b>Monetize your content</b> (available for creators hosting their content on • Spotify for Creators in select markets)<br>For people wondering “how do you monetize a podcast?”, Spotify for Creators has flexible monetization options for audio and video creators, with subscriptions and the Spotify Partner Program (ads and premium video revenue)<br><br>Need help? We&#39;re here for you at https://support.spotify.com/us/creators/<br>You can also find us on…<br>Instagram: https://www.instagram.com/spotifyforcreators/<br>Facebook: https://www.facebook.com/spotifyforcreators<br>X: https://x.com/spotifycreator",
+      "icon": "https://play-lh.googleusercontent.com/LsJlnsamYWU2b65Jv47LjqbzJgfLTui6WZr35WT8-iiUY_ujGEz-CrE-YdmT6O6WiREKvAP3W4QdMxAAICkv3DM",
+      "header_image": "https://play-lh.googleusercontent.com/3Ttlnkq4ujn1j3I1vMoQOQBqJssSGP8zasKyLJCvqOcZUxDRsZsmXDQlShIgqP_aDuTHtlYFN3SLWiq66YIJ",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/QiHI7jZG8xwnWGERwoZyHNrWvnJ4pAC9UhXs6EeaG4tWiQIC7sbkbZdFrHl6Gv7tfjvdmxuzerKNWwSJ8VRHWG8",
+        "https://play-lh.googleusercontent.com/DCswW6pBdWX9Tae1X0bUQ11MRkfaw7sdxP8MqHW4tgPuECWFgmf2nfPlROD_tlJ69JqGZ4usVF8QgWVjq4gV8w",
+        "https://play-lh.googleusercontent.com/BK5-FApLKfZvdquK9quJX8abOkF5U2ES7W6d17d4SequoRln0rAE_KZbI5spBb_FsPLfL90xtEEpyBtHTYSsHg",
+        "https://play-lh.googleusercontent.com/r5djDvkDTlIK8m6tn8WKkxbH8-DR3K_74oXslQHCdYj5xn-jAH-BMW2-sjECH1X8hj-5kW5TJ8aRHw6o35WYYg",
+        "https://play-lh.googleusercontent.com/5lD9QaivN-DXx2wt-Hrrqn1pL76MZfPy2xtsa50PnTPEK77XJm0nuWiSfInMe5e5OlAUGlukTyt1pghLHwfM5w",
+        "https://play-lh.googleusercontent.com/5TwXAshtWbzHmFEQXjcrDjttJT-1D_9IcnLjDK3PZzb6ZWOTBXgJa1ZRyHuoKXvc3keGqbFnIKy9pGqN0RpuFA",
+        "https://play-lh.googleusercontent.com/hkGOY4s38fAv4V-btn76l5eP-xOzPz5CZJKeiZXdl2LGdjCpMkPKjC_nV9qWihzuWA7W2H8yO0hTziNnqB5s-zA",
+        "https://play-lh.googleusercontent.com/Dx-TlnKaEbULXDQ2N4ceZRGfqHbAajRgxBKAM2cvJmgjS3ikYDPP3ODpvS5zBFu7lJ_M2IynPNeYhcKTgIE7_g",
+        "https://play-lh.googleusercontent.com/MEXRoC3Kzb8cPMbVCcPDGR0TpDSQpS4McwZtj7lL4cvMCr30znkxzJUr3YBjALptBVScWto76QtfayHVKmJR",
+        "https://play-lh.googleusercontent.com/P8afx5oigi73wiN6axa9mzNYfVBCDWVaopqfdieb_eMEbpUND3NHpfC9HwqqY4uAdiB_YPSVKyHUDc_nsw6ByFg",
+        "https://play-lh.googleusercontent.com/WCOHneZr4w3KHoB297N7PcHkTriMowmo-iy28mjTvkAFxLZoMd-OD9qPj1JJOz7MTJR9BZyJ7Rcrr_2GeBJDlg",
+        "https://play-lh.googleusercontent.com/UwC15H5uXc8eTdDWmZNW8SaOUbIHcSFn1h0yuWBVWrpuZT8aopSLHl1F_MmtcAJnV-EpyfZT9nhs83F_bnfHeQ",
+        "https://play-lh.googleusercontent.com/5ad91RsnjYipRB_nVz4x9EgaT4Q9Y8q9KmQDzY60fLSmbAkuvJlTU81ruTAPhRwRIJZz11PG4yweo0II755tCw",
+        "https://play-lh.googleusercontent.com/_TjRrW_Aa3kWrszcCggOXNGWdP2PTNej-AV10K7hhEE3o9w1VecUpa6hOfehCW5lhWtfWXn1F7ADnLPea5OfhYo",
+        "https://play-lh.googleusercontent.com/hJaTVibZT7tJmxvE-hcyY1mG9d76zBjmuaAXKVAGKBsabvk7NFVFWsp-Aqd0eC9AUHYBe1I3zLoly-SaUsk46A",
+        "https://play-lh.googleusercontent.com/MEXRoC3Kzb8cPMbVCcPDGR0TpDSQpS4McwZtj7lL4cvMCr30znkxzJUr3YBjALptBVScWto76QtfayHVKmJR",
+        "https://play-lh.googleusercontent.com/P8afx5oigi73wiN6axa9mzNYfVBCDWVaopqfdieb_eMEbpUND3NHpfC9HwqqY4uAdiB_YPSVKyHUDc_nsw6ByFg",
+        "https://play-lh.googleusercontent.com/WCOHneZr4w3KHoB297N7PcHkTriMowmo-iy28mjTvkAFxLZoMd-OD9qPj1JJOz7MTJR9BZyJ7Rcrr_2GeBJDlg",
+        "https://play-lh.googleusercontent.com/UwC15H5uXc8eTdDWmZNW8SaOUbIHcSFn1h0yuWBVWrpuZT8aopSLHl1F_MmtcAJnV-EpyfZT9nhs83F_bnfHeQ",
+        "https://play-lh.googleusercontent.com/5ad91RsnjYipRB_nVz4x9EgaT4Q9Y8q9KmQDzY60fLSmbAkuvJlTU81ruTAPhRwRIJZz11PG4yweo0II755tCw",
+        "https://play-lh.googleusercontent.com/_TjRrW_Aa3kWrszcCggOXNGWdP2PTNej-AV10K7hhEE3o9w1VecUpa6hOfehCW5lhWtfWXn1F7ADnLPea5OfhYo",
+        "https://play-lh.googleusercontent.com/hJaTVibZT7tJmxvE-hcyY1mG9d76zBjmuaAXKVAGKBsabvk7NFVFWsp-Aqd0eC9AUHYBe1I3zLoly-SaUsk46A"
+      ],
+      "score": 3.7263443,
+      "score_text": "3.7",
+      "installs": "10,000,000+",
+      "genre": "Music & Audio",
+      "content_rating": "Teen",
+      "price": {
+        "price": 0.0,
+        "currency": "USD",
+        "price_text": "Free",
+        "is_free": true
+      },
+      "url": "https://play.google.com/store/apps/details?id=fm.anchor.android"
+    },
+    {
+      "app_id": "com.spotify.kids",
+      "title": "Spotify Kids",
+      "developer": "Spotify AB",
+      "summary": null,
+      "description": "Introduce your child to a playground of sound with Spotify Kids. Packed with singalongs, soundtracks and playlists made for young listeners, the app is an easy way for children of all ages to discover music in a fun environment. Included with a Spotify Premium Family subscription. Try Spotify Kids free for 1 month with a Premium Family trial. Cancel anytime, terms apply.<br><br>Spotify Kids lets your child:<br>- Listen to audio they love with their own account<br>- Explore their tastes, without hearing explicit content - Discover music handpicked for kids by our experts - Hear playlists made just for young listeners<br>- Play their favorite tracks offline<br><br>Important information about the app:<br>- To use the app, you need to subscribe to Spotify Premium Family first.<br>- A Kids profile counts as 1 account in your Premium Family plan. You can create up to 5 Kids accounts for your Family plan, and download the app to as many devices as you want.<br>- The app uses your device’s internal storage to store downloaded music for offline play.<br>- The app streams content over WiFi and mobile networks, so check your data package and allowance with your mobile network provider.<br>- The app asks for your child’s name and age. This is used to showcase the most relevant content for your child and to personalise their experience using the app. Children may see different content, depending on their age. All information is fully encrypted.",
+      "icon": "https://play-lh.googleusercontent.com/eHoIAThfti0VN4XgyTcfckOMApiY1ZADrpm3YxYJGWrz04p8Rrq5wrofFFZHANDC6qLAZI5MqQUPKYiJ0bAmwrw",
+      "header_image": "https://play-lh.googleusercontent.com/oL-WfHuYAHtA_Bv-yRiNW2nhT7SMiNy7CNo61wW4EokWfjA4Ai8J5zNMg-56WD5cUmTf9z0VMgAPybQn6yQ1NQ",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/hMG7zZfnJFkSVA7cF2osk_VP7yCim8keydXoqVKriGRvSP8azv5UthVmbFS7JUFscnBQTLkMDfxke6VuwSzUyA",
+        "https://play-lh.googleusercontent.com/6Vojj4aL3FMkLP3wdbhHzh3FyWr7oysXG6M_DQSCal-2fnyl1Vh6HIBF9WfQri-Brgy9O4jtoc9DdeWe9F1Jrw",
+        "https://play-lh.googleusercontent.com/II6vRPnCph61eQmaHdL-qPXGENYa0J36yp2ha6sAIgcwPp-jKBH0Jrf47_27TG3liVnI0rm9DsPgvANu6ZsF",
+        "https://play-lh.googleusercontent.com/rJU2it4qUI_raSEXoR_DQ_WpFq2HcoY4NL4xW-qMpV_F0cyT51Vevco8btScqa0PwRbU3GX9MP18MHwQ3ZljEQ",
+        "https://play-lh.googleusercontent.com/7lLy6avZMhF0wmJq2VBjYL6Xig_b5UU5JIr2wAQRKo1alfJp7whqhuyoTcKNu_qmGQIMUZwpReW0Kx0HIfnWeQ",
+        "https://play-lh.googleusercontent.com/pbT06OUoFHN6mN1cJBL4Lc1uf8MRKc7XG94dXpY7MxkMgyL-C9SSdwpMjV9gVRYC-yRdxsGUUJ4MgrcR8ZV9",
+        "https://play-lh.googleusercontent.com/Vb-o7ERjFWAiQ7oURGHdg7kOFgmumgntLW2EPC4UziNk56YkfeDHpWjVeenBaEXav0LxWz4Hx_Ur9l7BV0gX3g",
+        "https://play-lh.googleusercontent.com/pmyI_w7LP299m9tV7HXnGUMm6Vzg64doOIsKRWE1AbyBL9NrTlLsBLQQ6yVJkb92LC5GVH5VN4uyRBcgd07-1e4",
+        "https://play-lh.googleusercontent.com/c0_D3K8u5j3SjCGC-mNaUPHvylbKUuH2Pz7Rab5wdcNcoylD6O9_VOe4P5r6hi42hqEOrqxTSAvIAGjjcgByhw",
+        "https://play-lh.googleusercontent.com/l3EUEuJ3rHJuQtTRjZuLeY-WUE0F8yMlxOBApbRly3gjCAcwSg7tn9OAGuJyNWWyyCH8wKOAvBbe9rSQwvu_Pw",
+        "https://play-lh.googleusercontent.com/uRO0y-j4U0A7E8iCyrS5_UmjP9qpHBKasoyVWx5qhY3jIr20NVCJ-CzDoBQ4CITi9pblUyEp8S4webev-olIKw",
+        "https://play-lh.googleusercontent.com/0NVT9Wc19rHhRp9r-C7kRU4m6_vI37hxVFxNbcitfEdU9AyegzQ9fEogFWSN_MaVulYx1y3zpV2-oqppiwbUbw",
+        "https://play-lh.googleusercontent.com/GRIv4y9u3oHLKa7F-ahomAlGHqt3w1XVAlamHEi7pD2Q-Mh2n0o6rI18m8ZX3xCakRCTO3GchwysCbKqZsiHWA",
+        "https://play-lh.googleusercontent.com/jxQ3Sv2bOlligATWau9WNexjENkCgEnNW6e4en0hNM5OcLhZDsgfMV4-TFlgt3VUA__l2mcopD37t3eRFP3_cQ",
+        "https://play-lh.googleusercontent.com/pmyI_w7LP299m9tV7HXnGUMm6Vzg64doOIsKRWE1AbyBL9NrTlLsBLQQ6yVJkb92LC5GVH5VN4uyRBcgd07-1e4",
+        "https://play-lh.googleusercontent.com/GRIv4y9u3oHLKa7F-ahomAlGHqt3w1XVAlamHEi7pD2Q-Mh2n0o6rI18m8ZX3xCakRCTO3GchwysCbKqZsiHWA",
+        "https://play-lh.googleusercontent.com/l3EUEuJ3rHJuQtTRjZuLeY-WUE0F8yMlxOBApbRly3gjCAcwSg7tn9OAGuJyNWWyyCH8wKOAvBbe9rSQwvu_Pw",
+        "https://play-lh.googleusercontent.com/uRO0y-j4U0A7E8iCyrS5_UmjP9qpHBKasoyVWx5qhY3jIr20NVCJ-CzDoBQ4CITi9pblUyEp8S4webev-olIKw",
+        "https://play-lh.googleusercontent.com/0NVT9Wc19rHhRp9r-C7kRU4m6_vI37hxVFxNbcitfEdU9AyegzQ9fEogFWSN_MaVulYx1y3zpV2-oqppiwbUbw",
+        "https://play-lh.googleusercontent.com/c0_D3K8u5j3SjCGC-mNaUPHvylbKUuH2Pz7Rab5wdcNcoylD6O9_VOe4P5r6hi42hqEOrqxTSAvIAGjjcgByhw",
+        "https://play-lh.googleusercontent.com/jxQ3Sv2bOlligATWau9WNexjENkCgEnNW6e4en0hNM5OcLhZDsgfMV4-TFlgt3VUA__l2mcopD37t3eRFP3_cQ"
+      ],
+      "score": 2.7755103,
+      "score_text": "2.8",
+      "installs": "1,000,000+",
+      "genre": "Music & Audio",
+      "content_rating": "Everyone",
+      "price": {
+        "price": 0.0,
+        "currency": "USD",
+        "price_text": "Free",
+        "is_free": true
+      },
+      "url": "https://play.google.com/store/apps/details?id=com.spotify.kids"
+    },
+    {
+      "app_id": "com.whosampled",
+      "title": "WhoSampled",
+      "developer": "Spotify AB",
+      "summary": null,
+      "description": "What is the sample in this song?<br>Who covered my favorite artists?<br>What remixes were made for this track?<br>WhoSampled knows!<br><br>Discover the DNA of the music you love. Scan the music playing around you, or your Spotify library, to uncover samples, covers, and remixes - and explore WhoSampled&#39;s vast universe of musical knowledge.<br><br>Awards include:<br>- The Guardian - 25 BEST ANDROID APPS OF THE YEAR<br>- The Telegraph - BEST MUSIC APP OF THE YEAR<br>- Music Ally Digital Music Awards - BEST MUSIC APP<br>- Named one of the world&#39;s best apps by The Next Web, The Sunday Times, The Independent, and more<br><br>Explore the Music Behind the Music<br>WhoSampled is the music DNA discovery app that reveals how songs are connected. Explore the world&#39;s largest database of sample-based music, cover songs and remixes, and discover how your favorite artists influence, and are influenced by, others.<br>Whether you&#39;re into Hip-Hop, Electronic/Dance, Rock, Pop, Jazz, Funk, Soul, Reggae, Classical, or beyond, WhoSampled is an essential music discovery experience.<br><br>Key Features<br>- Discover music through your own collection. Scan your Spotify library to uncover amazing connections for the songs you love.<br><br>- Identify music playing around you and instantly see its samples, covers and remixes.<br><br>- Access the world’s largest and richest database of music DNA, with over 1,287,000 tracks, 399,000 artists, and continuous daily additions. Search for any artist or track even if it&#39;s not in your music library.<br><br>- Beautiful, ad-free, clean interface. Simple and intuitive navigation makes exploration effortless.<br><br>- Compare songs side-by-side and listen to full‐length tracks via YouTube (where available).<br><br>- &quot;Now Playing&quot; feature – switch from Spotify to the WhoSampled app to instantly see the musical DNA of the song you’re listening to.<br><br>- Highly detailed information on any sample (sample timing, sample type, part sampled) lets you pinpoint exactly where and how samples were used.<br><br>- Share your finds on social media.<br><br>- Deep and unique music charts that show you trending and top-rated music as well as the all-time most influential artists and tracks.<br><br>- A host of other features and functionality including the ability to save favorites and contextual recommendations from every sample, cover and remix.<br><br>Dig deeper into the music you love. Dig into the WhoSampled app!",
+      "icon": "https://play-lh.googleusercontent.com/354H7O1xFIY454fkMEQpAwM4peQb0l6C5gB535Ke3wNp_An-i897qv3b-2mm1U6mt-DHySEF1pS5EQ49CV2o",
+      "header_image": "https://play-lh.googleusercontent.com/1WHmCdnU8ua3Icln_CUsNi3vbMFb2sAfUBlcqusI14lAndGdDpFj-3m74_eEN1GwkI0JqbgMY_v1jxp9U7nHlw",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/ehhi3uTCAP5gERswPtOuVw7wJAsn2bnH5_wjpbL8gyR2W83qnbjFLeRt9xnZ5Cz9ptIdUQ5JlUN2dJKUQ9j91A",
+        "https://play-lh.googleusercontent.com/jXP-HsnYt4pvNmg1WSUXt_DsPeeNCvMGe6R8HNnilWVp0jk3qvX9HSggzNPlk7SuUFqdL6TACxX7-i5DGkdGEw",
+        "https://play-lh.googleusercontent.com/69s4kKD2vctWZT-gIK1gR9LLDN5eN98ETGO8tokct9iFyftdX83LEdqhuF0tqf3cl0rTzT1iecjW4MdKGmW2vw",
+        "https://play-lh.googleusercontent.com/HQfYczivVoNGl6hXg51FyTw2gIc3WJ7wtyY2hHCgb05OLQs8swx_jbAUW9IYm4s2q6I94VP-wKVyAR_EBOsw"
+      ],
+      "score": 4.3913045,
+      "score_text": "4.4",
+      "installs": "500,000+",
+      "genre": "Music & Audio",
+      "content_rating": "Teen",
+      "price": {
+        "price": 0.0,
+        "currency": "USD",
+        "price_text": "Free",
+        "is_free": true
+      },
+      "url": "https://play.google.com/store/apps/details?id=com.whosampled"
+    },
+    {
+      "app_id": "com.google.android.apps.youtube.music",
+      "title": "YouTube Music",
+      "developer": "Google LLC",
+      "summary": null,
+      "description": "Connecting you to the world of music:<br>● Music content including live performances, covers, remixes and music content you can’t find elsewhere<br>● Thousands of curated playlist across many genres and activities<br><br>Get personalized music, perfect for every moment:<br>● Personalized playlists and Mixes made just for you, built around your favorite types of music<br>● Personalized activity mixes for your Workout, Relax, and Focus sessions<br>● Create playlists with song suggestions or collaborate with other music fans to create the perfect playlist<br>● Personalized Library to see all of your liked and added songs, playlists, artists, and albums<br><br>Stay on top of the trend and discover new music:<br>● Check out curated for you mixes such Discover Mix and New Release Mix<br>● Discover music based genres (Hip Hop, Pop, Country, Dance &amp; Electronic, Blues, Indie &amp; Alternative, Jazz, Kpop, Latin, Rock, and more)<br>● Discover music based mood (Chill, Feel Good, Energy Booster, Sleep, Focus, Romance, Workout, Commute, Party)<br>● Explore top charts from all over the world<br><br>Enhanced your listening experience with unique features:<br>● Song lyrics so you can sing along to your favorites<br>● Switch seamlessly between audio and video<br>● Listen on your phone, desktop, smart speaker, smart TV, car, smart watch and within your favorite apps.<br>● Add a Tile on your Wear OS watch to quickly access your music.<br>● Compatible with Google Maps, Waze, Google Assistant, and more.<br><br>Upgrade to Music Premium (available in select countries) to enjoy:<br>● Listen to music ad-free<br>● Play music in the background<br>● Access your music downloads, including smart downloads<br>● Switch seamlessly between song audio and music videos, only with YouTube Music<br><br>YouTube Music Premium members may still see, hear, or experience branding or promotions embedded by creators.<br><br>----------<br>Only first-time YouTube Red, Music Premium, YouTube Premium and Google Play Music subscribers are eligible for free trials, introductory offers or promotional pricing.",
+      "icon": "https://play-lh.googleusercontent.com/MyptZXmcCyF59phIWPsNCfHq6zSO_ojEdw_4rMYYWPOGdikSjqeOXcoszBZ053VYpINe5K7ZR9KV1nkFWgxdOw",
+      "header_image": "https://play-lh.googleusercontent.com/eHYRhj3SiZzMwHubjWAZTA4TAN2yiznhV1uOnivseAtiPf6sCi6tlv0nbBpJIreECvSP4OijBTF8zccNNmfCuA",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/Oc-pD5pp5S62_aqi5OpOLj_PwWTa1I0ycYUgQZVXdFXarBlntuYx3hqOkWogqB7j8iYGg8_spAqwJus0e2UB4Q",
+        "https://play-lh.googleusercontent.com/eXAAZer4hpskl-u3LuLTDsaPyTPrQOsMJEHJkRR6r2uv8fMs5iGGfF1V92N69MaqBdE5wz_TErzh91pxSLg0nw",
+        "https://play-lh.googleusercontent.com/lyuPrXX4Cx1wMzPxpUSVFKwbjPwEAHp9o6tk2qMSG6IIDgA4NFI-Cf_fq0XCreqpdMocVFMvC0EegBt5eFQ6zA",
+        "https://play-lh.googleusercontent.com/q92sPaEL7xDJw9VaWg2_fEeLm3FptO1D33WShT5P12x34A0E3lTvEcxZ4VJ7zyINlRHqudWQnYuBx4XJWyY3uQ",
+        "https://play-lh.googleusercontent.com/0IehFEe1J9MCG6D5r4eGo9IPSalZSFh6IX0Cv7jrk4iMrESPCIOq96yRpq1NkeQO7OQnrtE_xO_0ZJBBsYYgLFY",
+        "https://play-lh.googleusercontent.com/btRbajNE-TnA9SQm5rbVWoo2_LW5OiSR3eV03rZNd5CZoyIjqx_Ih-NTnT644OS8WJLiEb4LfXaTrFvyCpJY",
+        "https://play-lh.googleusercontent.com/bqvU82C3OB9zThGomm1hCHy-LKsQRW7Ya-LzveukI35QYgvWGrUSOgTPK6BlNPdpIGZCybjckEQ_CXDfv6V1lg",
+        "https://play-lh.googleusercontent.com/zOYU_VbqtGD2aaqVVUA1_PanROxFPwpeIeFxFOI7age50FdU0kNHX_Q4t4RzQXYc57jxaoocy6_XvFAZ5mAr1w",
+        "https://play-lh.googleusercontent.com/GrVEB4xClz2c29sA6j3bpOfBOr_0MufphGbkTTMSUIKCYomDOtMEwe99R6keLFwV2G8AKTHEgKDsAGOxUmdur50",
+        "https://play-lh.googleusercontent.com/M-4VXULbiQpm-dIqQEY68hg36xoXQOLuqroDwiTkAika3FRXS-HEXKKQWE27rgkc6_KB6jScB4g0dl6c4P2r-a4",
+        "https://play-lh.googleusercontent.com/xMA_JJPXEhcaksPlC9hz33gRY5QLEcX3Cr9FLEDF7IRuxeZKnsY-A4-vRmcLuWjYYvwVt_phP0BSgef6Sbo6bw",
+        "https://play-lh.googleusercontent.com/C_2-0ugJgXPb2RsWQR1KOY-QZCczE4Z527NIINNZ9oX4AS6-askhf3-6Y6M0tP2mHOaJJVelcAqvGM8mpHatvA",
+        "https://play-lh.googleusercontent.com/Dk4gs9cPcfELrOPz2sTSq__q4iVnmvYfL34D1g8mrl59mWcNERewXMdfU_OAZaopFvFhu6IvPxQJ_y7Bw84Sbw",
+        "https://play-lh.googleusercontent.com/VIp7AfLOYxEVbIJR68VaVtoxt9jHU0cC6TjIRNjiNf7EEFadujsCLd4P1ge7ShtMr2kt7qsr1GkW8VPviRTt-w",
+        "https://play-lh.googleusercontent.com/pqUNj9WFd9uxbth1-Z_7ktu-tfIsFp_39bn6UpY-e18AV3VJnyat6dKHL5A1WTEsLZSfUMsNnFToz2f_IDk8gg",
+        "https://play-lh.googleusercontent.com/LtTpsDiDtxMzVtDQkLKg4M1Xb4EO4-jnGCK7_WfqGiwGoZcVNh5wYhqjr0iF4kdwifao_tdOydW3biQtdHmwuw",
+        "https://play-lh.googleusercontent.com/Zwo0zolUWYzNxh9fSmIeGfHZWq8rdHn134SPLTNo5CXNw3F-Q5RrxEoF629C7APoq2IEhzQGppnoqN6YcBxsNA",
+        "https://play-lh.googleusercontent.com/_HFY3qffaeAZAicU_tHYKI3jxqE0q8Sqp-Zp0ekfSSci4VcxxQXaxPpxay2wIN6JdnQ4Ym0vsx7UPyHzr_2T",
+        "https://play-lh.googleusercontent.com/nQEzM7osq1rWaktE3Tsa4vmWdOtNUbtYzjILmCvFBl62g32D4oHH6vHZxHAoSA5cWQHxMc5WXRU9iBNoEjUpm_s",
+        "https://play-lh.googleusercontent.com/qF-3BogmpZ-8AlHZ4Gf4iqfc95AU965La6GxTxkmglVv5s5lqkO3Xa6M__aFofPK9AaWbTRXOiR4u6qiDDbUTA",
+        "https://play-lh.googleusercontent.com/QkD5umqlrCAVGfdRtIJP51JrkL8ZMJb5rK1ZuYuPE5NUHLktB_eXEAoMTg9_u_T2lVDUtABFGx4vo0614o_d",
+        "https://play-lh.googleusercontent.com/uwGjGIBta41UY-ZPTz-6hByNFMcrL1GJj3x_sPKuen2lRhzmlHXkcGwpTMBWy34WHwSiet8xd6KETL8i0qP0",
+        "https://play-lh.googleusercontent.com/Ss2qRCDniGIsF5L3seKnrd6-HLYI-xOHwFfJIZvDrjgxKR2G58FwGUW57It5CAhwhv7P5inI8EmbABADh1J56d4",
+        "https://play-lh.googleusercontent.com/ooWmhaTOJott5EhLeaSVNk4xFVqOy_Q-OobU7M9STXMipI9OkFdQCjqeZIeAW2glcy9SdPqVpkiQaqX1tFHWdjA",
+        "https://play-lh.googleusercontent.com/mAbA3h6l1OYQ9V-CYCvG5n39AgMn8mc_Xny5eHZPe5DEWzu2zeGg4Nvg4gGBIiK6T914bOlQHPx4muLITnP7gA"
+      ],
+      "score": 4.435444,
+      "score_text": "4.4",
+      "installs": "5,000,000,000+",
+      "genre": "Music & Audio",
+      "content_rating": "Teen",
+      "price": {
+        "price": 0.0,
+        "currency": "USD",
+        "price_text": "Free",
+        "is_free": true
+      },
+      "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.youtube.music"
+    },
+    {
+      "app_id": "com.google.android.apps.youtube.kids",
+      "title": "YouTube Kids",
+      "developer": "Google LLC",
+      "summary": null,
+      "description": "Inspire your kids to uncover their unique interests<br>Help your kids explore video content they love and parents trust, in an app made just for kids. With easy navigation tools and a suite of features, you can help your kids spend time online uncovering new interests, unleashing their imagination, and building their confidence in their own unique world.<br><br>Help your kids grow at their own pace<br>Your kids are unique, so they should only see content they&#39;re ready to explore. Decide what videos will help them make the most of their time online, then personalize individual profiles using custom content filters as they grow.<br><br>- Help your youngest kids learn their ABCs, nurture their curiosity, and more in the Preschool mode.<br>- Expand your kids interests to songs, cartoons, or DIY crafts in Younger mode.<br>- Give your older kids the freedom to search popular music and gaming videos in Older mode.<br>- Or hand-pick the videos, channels, and collections your kids can see in Approved Content Only mode.<br><br>Rewatch videos and bond over favorites<br>Quickly find your kids’ favorite videos and the content you’ve shared with them in the Watch it Again tab.<br><br>Shape your kids’ viewing experience with Parental Controls<br>Parental Control features help you limit what your kids watch and better guide their viewing experience. Our blocking process aims to help keep videos on YouTube Kids family-friendly and safe – but each family&#39;s preferences are unique. Don&#39;t like a video or channel, or see inappropriate content? Flag it for our team to review.<br><br>Set a screen-time limit<br>Encourage your kids to take a break in between exploring content. Use the Timer feature to freeze the app when screen time is up so your kids can apply their new skills to the real world.<br><br>See important information<br>- Parental setup is needed to ensure the best experience for your family.<br>- Kids may see commercial content from YouTube creators that are not paid ads.<br>- See The Privacy Notice for Google Accounts managed with Family Link for information on our privacy practices for signing in with a Google Account.<br>- If your kids use the app without signing in with their Google Account, the YouTube Kids Privacy Notice applies.",
+      "icon": "https://play-lh.googleusercontent.com/XmNSJLiwxfeoGwofbTZ37le-jDNAdZmHbVo7un7y2g-d-A3iD0LKUm1FMAgdURw8PFEiFh4Vv14u7q_nvET-",
+      "header_image": "https://play-lh.googleusercontent.com/BIdJ5_eyX7XNTz59LUrFzN80_w-8fCgx2Z-N-u3klOo9ZYORcwmnO4onWOSvetdFn6NLbS4jKB7Kq1yGFNg0jMs",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/VgW7lY4aOBRL7J6rJLuSLJAZJe9VzQiu69nXCR2eoOSTEFpp632Cti1eJvaotqOK3GaG4-hSUc4ewjUJqGcS",
+        "https://play-lh.googleusercontent.com/U-EchrubtjngMzWSpz05UiZMRnoR34Co8iPc6iehjkaowoY5U682BMp24JFRqkS4O1egzJg1vuohmEPLCIhgzg",
+        "https://play-lh.googleusercontent.com/33lUkNU3dPXlq3vytnbTg2OZwk9gouUyvKB3nXF5070bGDOwxrBKFhUACaMCcA-824QmhwfwEkiGd8WqZM8g",
+        "https://play-lh.googleusercontent.com/hzXdog7tJV0BLF1KDtJxo2wNjLDxr_lEOas0h4PYktAe98FAWYUGXxlKYFY3zxAo7fI8QbHIcvBIDqOXiWrW",
+        "https://play-lh.googleusercontent.com/v9gHeJ5WeIT6DQ6sG9saWSbYCQLMZDdDxvEnbiAvWpsVGgD-Ho6pv4xG4DDRRToY6LmqWPKsQgWs0en739viwg",
+        "https://play-lh.googleusercontent.com/QRWhZ_I4ffgLRXPxgJjivA05Qdej-iyJs_5F22I89K1KJZJzHFiDExaLXDmZ-wNbOC-j7sqNZQ6r6_pqqHgM",
+        "https://play-lh.googleusercontent.com/U8_cyylRFKTPsh6gRAJHvR2KaOj4HPH0pbHo8p5dMQQTNelHMC-GxwZHDxp8m0VIcqgBEh8aFK9-ZPa3D_jNJQ",
+        "https://play-lh.googleusercontent.com/SfA04kyP2ARKlGrJgXTi_hiQq8TIGYjsIqNQt9TpU__1wyGF6u1uC1P4_EgMtAQK6rj3SoJmFlOIDaimLMIMYwQ",
+        "https://play-lh.googleusercontent.com/CuRuPRZVZCIiwMIjUDUn9kYF3cyBoJizh-sWrsYx3U24KFlSQPc4lxTSwsFqUU4F6jAn10ei0ItUXjDno5qN9s0",
+        "https://play-lh.googleusercontent.com/zYjZyFnXqMDqqxLdIFYSRgn1JiAX4ONx1W_QCgv0gID6YnCtVZrOMCfiJ5TWZCISem3jTEQxPWvEZaBaJyyaoA",
+        "https://play-lh.googleusercontent.com/r-d8NEjuFaG1Qpn6NpaMe02u818HcLZ_iud9PXb-cOjc4t8Tsadp820RXaZIjjeDz5YiPBJgzh4osYgatUdW6_Q",
+        "https://play-lh.googleusercontent.com/D2vThY2uZxs07MHO4FDAuw_DJdIEy01HLNiiT3FMDMJPJti-ZADlTrP93iLLZPou2CBHZRiAFEJo9N_62l8tXv4",
+        "https://play-lh.googleusercontent.com/0DqmpZuexVSGN86hQgHooBhUTaQ8B8E0-9Sem9IV5Vl7zf9d7OuG7R4ZV52Og4iX0QEC_Wo3m7lBTRUlvbemQg",
+        "https://play-lh.googleusercontent.com/jLO4JFdVQUn8fIqKPEngawThHjoPXN0K1VxFnMVRY3a9JizWkBIkUUk9jfrruItt2mhaNUhlSMIgEX0JQ6Jdqw",
+        "https://play-lh.googleusercontent.com/tZwKHr3vB8_s1156z10bZy2gTP-yd9ANW5budM-7eSGLQ_h_CKnWTaSow07C1qzexJYXxEEEdKlWPbe5FdSOIg"
+      ],
+      "score": 4.21672,
+      "score_text": "4.2",
+      "installs": "500,000,000+",
+      "genre": "Entertainment",
+      "content_rating": "Everyone",
+      "price": {
+        "price": 0.0,
+        "currency": "USD",
+        "price_text": "Free",
+        "is_free": true
+      },
+      "url": "https://play.google.com/store/apps/details?id=com.google.android.apps.youtube.kids"
+    },
+    {
+      "app_id": "com.pandora.android",
+      "title": "Pandora - Music & Podcasts",
+      "developer": "Pandora",
+      "summary": null,
+      "description": "Welcome to Pandora, where you can experience a curated listening experience that’s uniquely yours. Every Pandora station evolves with your taste as you play music and listen to songs. Seamlessly create playlists to listen to your favorite songs, artists, and genres. Easily search or browse to find recommended music or podcast stations for your mood or activity, find songs, or discover new entertainment that speaks to you. <br><br>Download Pandora today to get instant access to your favorite artists, music, and over 1,400 podcasts. Plus, stay up to date with the latest singles and releases, and download them to enjoy streaming music offline.<br> <br>PANDORA APP FEATURES:<br><br>STREAM HOLIDAY MUSIC STATIONS<br>- Get into the holiday spirit with music stations like Country Christmas, Holiday Hits, Christmas Radio, and more.<br><br>LISTEN TO SONGS, MUSIC STATIONS, AND PODCASTS<br>- Start streaming music offline and enjoy all of the current global hits for your personalized music experience.<br>- Podcast and music streaming: Take Pandora with you wherever you go with Android Auto for your daily commute or your next road trip.<br>- Voice mode: Search, play, pause, skip, adjust volume, and thumbs up music with a simple voice command.<br>- Find songs and play music: Search by artist, song, genre, and more.<br>- Enjoy your own personalized music or podcast experience from anywhere with the most powerful music discovery platform.<br><br>PLAY MUSIC WITH PANDORA MODES<br>- Meet Pandora Modes: Choose from six different modes to switch up the kind of music you&#39;re hearing:<br>- My Station: Listen to songs with the music station experience you know and love.<br>- Crowd Faves: Stream the most thumbed-up songs by other listeners.<br>- Deep Cuts: Hear the B-sides from featured station artists.<br>- Discovery: Listen to songs from artists who don&#39;t usually play on this station.<br>- Newly Released: Stream the newest releases from station artists.<br>- Artist Only: Hear songs from the station artist.<br> <br>CHOOSE HOW YOU WANT TO STREAM AND PLAY MUSIC<br>- Pandora Free: Discover personalized stations that make sense. Watch an ad to search and play any track or podcast, plus enjoy unlimited skips.<br>- Pandora Premium™: Subscribe to enjoy your favorite songs, podcasts, playlist maker, albums, and more. Access unlimited skips, ad-free music, and seamlessly download your playlist for streaming music offline.<br>- Pandora Plus™: Subscribe to enjoy personalized listening experiences with ad-free music. Find songs and discover unlimited personalization for playlists and podcasts. Enjoy ad-free music with unlimited skips and replays. You can even make and share your playlist in a few taps!<br><br>Pandora Plus subscriptions are $5.99 per month. Pandora Premium subscriptions are $11.99 per month. You’ll be charged as a recurring transaction through your App Store account. Pending trial eligibility, charges for Plus ($5.99/month) or Premium ($12.99/month) begin at the end of a free trial unless you cancel 24 hours prior to the end of the current subscription month. Any unused portion of a free Pandora Plus trial period will be forfeited if you upgrade to Pandora Premium. You can manage your subscription, cancel, or turn off auto-renewal through account settings in your App Store account. Pandora is available to US customers only.<br> <br>Some advertising exclusions apply. Skips, replays, and offline features may be limited by certain licensing restrictions. Pandora may use large amounts of data, and carrier data charges may apply. For best results, we recommend you connect your device to trusted Wi-Fi networks when available.<br> <br>Terms and conditions:<br>www.pandora.com/legal<br>www.pandora.com/legal/subscription<br>www.pandora.com/privacy",
+      "icon": "https://play-lh.googleusercontent.com/XgDrpaSgIZyml9rjxwY2ZIkVQvhqrSh7FCkD2FDYUJgUWZt33gbVaeqMZLl8UhJGkmObLwivCMPAPY-jlpcp_PQ",
+      "header_image": "https://play-lh.googleusercontent.com/XHexaQIN8x936FLWJwNZDZVzSiZzNsjrOADU1unO_0C0mTpR6QEYbzcZdPvafXHIRGGXGlfNIHgRVP2dnNqb-g",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/erOk-U011d2tnWu9X0Ebl7XZNkfylcuKtpWbv1l5fR_TZkFTmobjKEqPNGfUGLeyVET1KbZ52z_zkSPEFTn59Q",
+        "https://play-lh.googleusercontent.com/iFYIE3AvRHuNSxjHf2pIqB0aLetuD85E8MPQqa586FRdDGntLVDFhPIGiE_gvoPW5piodhRybNJ6M0WabXg-je4",
+        "https://play-lh.googleusercontent.com/ybGVWUdnj_weBLBbyYeOdRYhuT05Qe5MNCDziE0bZxCOvnnuuB_Zoq_r8MeiZgOMJ_h5t_JMV1x28NHsjsTWZg",
+        "https://play-lh.googleusercontent.com/xu_pp16cWjtH5vnlSG3aoq-3rQjinv9VM_gwpRgEyvLsJ2vCevHqzNZA9KAEd4ZWb0IqgwAPdSDMtmKKE-rvbmM",
+        "https://play-lh.googleusercontent.com/ZXcjzqHs6Lhyoo6Nv-YrU2rD2J8_y2dDik_sTIvfaIRuUhZhiXfBXFqi28jph1vGmIc__wx3a2zu6ko0FJZl",
+        "https://play-lh.googleusercontent.com/qKWBqOAclu-U6yKExbau6TxP6nm_5YoeVhMlDsMzIPb6HHlwSQniIa21YJqsPlAQ5b9bNUaJAsjUVfEuft1Vwg",
+        "https://play-lh.googleusercontent.com/hK9pgoT9rgSDnKD3tGL3t0Lx-k6GBHph6n2qiGhKpoExz4_SkoAdxnKsk23xL9dKadWHzB-O_6bl9KgdDJC8jQ",
+        "https://play-lh.googleusercontent.com/vH4nLKHt2HAuXkWrRskGAqkb19DPqRNLm_lGpRXcnq0U28BJIMEyKbGgB3Dreop4HbWuQtej4j6PJozbF4g37Yo",
+        "https://play-lh.googleusercontent.com/1Df2DKeUGEc9A3LaZaBDxXv6rwtkVCenVy29qZ7h0PxHNdo_9pRvrrDm2PQaXrEzBpkY4-w4nMJYTfqpvCgd",
+        "https://play-lh.googleusercontent.com/W7KCeBZUVvmCQYBytUK0pMw-4IreVe3WcDGNfARpedA8Xpfah98fEse5UciDzG_73TZVwTEiAppc8RzkNAH4IQ",
+        "https://play-lh.googleusercontent.com/n4DhRji63toWHmA0Uo_kKWSCFmTxBrzjNrkM63CnX1kN9GAs3HndSK0WgRHt4PahZDM3WoBFJ3vdHooJyB-67G0",
+        "https://play-lh.googleusercontent.com/WohvbKT4NaHCVs7zjokCUW4DwVMfv9im83pFl8WCPFZldD9CFhJ5pUHyXEO7nUSlXH2cD0LqkG1gnE4fHoz6yA",
+        "https://play-lh.googleusercontent.com/hK9pgoT9rgSDnKD3tGL3t0Lx-k6GBHph6n2qiGhKpoExz4_SkoAdxnKsk23xL9dKadWHzB-O_6bl9KgdDJC8jQ",
+        "https://play-lh.googleusercontent.com/vH4nLKHt2HAuXkWrRskGAqkb19DPqRNLm_lGpRXcnq0U28BJIMEyKbGgB3Dreop4HbWuQtej4j6PJozbF4g37Yo",
+        "https://play-lh.googleusercontent.com/1Df2DKeUGEc9A3LaZaBDxXv6rwtkVCenVy29qZ7h0PxHNdo_9pRvrrDm2PQaXrEzBpkY4-w4nMJYTfqpvCgd",
+        "https://play-lh.googleusercontent.com/W7KCeBZUVvmCQYBytUK0pMw-4IreVe3WcDGNfARpedA8Xpfah98fEse5UciDzG_73TZVwTEiAppc8RzkNAH4IQ",
+        "https://play-lh.googleusercontent.com/n4DhRji63toWHmA0Uo_kKWSCFmTxBrzjNrkM63CnX1kN9GAs3HndSK0WgRHt4PahZDM3WoBFJ3vdHooJyB-67G0",
+        "https://play-lh.googleusercontent.com/WohvbKT4NaHCVs7zjokCUW4DwVMfv9im83pFl8WCPFZldD9CFhJ5pUHyXEO7nUSlXH2cD0LqkG1gnE4fHoz6yA",
+        "https://play-lh.googleusercontent.com/9dFnz1NLqHIJK0EamCvzDkjpZMppm41Rls95xxyQx-g-5xr_PBRprdQEl2dXPZ5fTBTq2uwiJYGSla67SDQO_g",
+        "https://play-lh.googleusercontent.com/eoWGH_bm0NgDCD6Q6P9Ldtw3aKNDfQ2WPkOVPN86tkOEBeZfbWZKGfAbVTIpPkai4QPgg_WYYFF-Mnlhyucs",
+        "https://play-lh.googleusercontent.com/3ki_qgd9yCJNSd9f6LryIodA8fTNvU_OMBfW3LmkCoroXHqGweCW3ufKSXaU0P-EpcPg8r_lYEdnaGv5peSXM0o",
+        "https://play-lh.googleusercontent.com/FRProluRrZb-eDEXkbL3z2KH5AGkM23PH0ZD_sN8KhjV2vvBOie2xg_axW6JTvSfqwmTbmCS9zYw_BVxk9rtfN0",
+        "https://play-lh.googleusercontent.com/rBeNC1ogkfjHvZwQA3F9bf8Nq8elPdmsDnt249xn551LCqOmvNrQ9d7c0QX0SqtTKej83irUrPL7b9L0VI8Y",
+        "https://play-lh.googleusercontent.com/1nvQ8m1q4vzlEo5A1FvQMEVJQWYtWfSAwzXKjgxWPuPCQ6kE_QWjCU5PylxhEy_sTAJt6pmVT8R7rNvx5G-Q8w",
+        "https://play-lh.googleusercontent.com/GZmg3v8pDMunrNwHfMM4uHK0_VV_VNQ77Fo5wT2u4srmKzX0as7uTBhC3FqwmETFqZn-BTipfHxbgx2xGC1D-A",
+        "https://play-lh.googleusercontent.com/r_JUloIzG2Z6y8bxSzHaAQEfRTG5wKtoiIKlCxMkcx-6512HRmhe5qPYT2kb7EYb1W4148Oz0cwGA7LT33-DxQ",
+        "https://play-lh.googleusercontent.com/alThz13ai69Vf-kZ8fJKtJvZKN3J8a741TIhQikZ-m4f_bWN5BsQS8IdrmbepVkY-Rjt3md_svtjsIAxQXc3IQ",
+        "https://play-lh.googleusercontent.com/cljBdUdy1433N4RCVWAx07Jj3jIpe0cdbrOrmGTDxFclH_PfsAU4vjDOZfRz1IAWhxTKkcEgoo8b4vT34mbnRw",
+        "https://play-lh.googleusercontent.com/Owmsr0aIL43HhIUMW6o7bpLuV4PDYIhVCuI94hzhUKjJj8PDMhFYE20BwMFNhOrVmzvNritVWwYiSZ0Ii1DcrA",
+        "https://play-lh.googleusercontent.com/Rg6ALKVdM4cVx4WMl3kZRQu8PDXXnyfjyFlJkR5tNHJkgOsqKZ4Wv0KSslgzg23BVG3_p5AwvVVg3ZWVqRyH",
+        "https://play-lh.googleusercontent.com/Q9H6OaQHG7fqiCJnyQstwuRTwKcLhzXYyvQtYhCYlMSPoeK0wuwx9J5jeQrcNkRvAe4wirQJ-YV1Xx4nCcLSZwU"
+      ],
+      "score": 3.889157,
+      "score_text": "3.9",
+      "installs": "100,000,000+",
+      "genre": "Music & Audio",
+      "content_rating": "Teen",
+      "price": {
+        "price": 0.0,
+        "currency": "USD",
+        "price_text": "Free",
+        "is_free": true
+      },
+      "url": "https://play.google.com/store/apps/details?id=com.pandora.android"
+    },
+    {
+      "app_id": "im.bigc.lively",
+      "title": "BIGC-THE SHOW Vote & Bias Live",
+      "developer": "(주)빅크",
+      "summary": null,
+      "description": "**BIGC: A Special Encounter with Your Favorite Artist** <br><br>Beyond the boundaries of space and language, global K-POP &amp; K-Culture fans and artists connect at the closest distance.<br>From official voting for &#39;THE SHOW&#39; and &#39;THE K-POP&#39; to live streaming and limited-edition merchandise shopping!<br>Experience special moments with your favorite artist anytime, anywhere on the newly revamped BIGC.<br><br>**[Key Benefits of BIGC]**<br><br>**▶ VOTE: Official Voting for &#39;THE SHOW&#39; &amp; &#39;THE K-POP&#39;**<br><br>- Participate in weekly live music show voting to gift your artist the No.1 spot.<br>- Join global fan funding events to support your bias and participate in daily fan missions.<br><br>**▶ LIVE: From Real-Time Broadcasts to Exclusive Concert Streaming**<br><br>- Watch &#39;THE SHOW&#39; and &#39;THE K-POP&#39; live while communicating with global fans via real-time chat to cheer on your favorite artist.<br>- Enjoy everything from exclusive concerts and fan meetings to special, one-of-a-kind live streams only available on BIGC.<br>- Experience live streams without language barriers through real-time multilingual subtitles and seamless high-definition streaming. (High-quality VOD replays are supported after the show ends.)<br><br>**▶ TICKET: From Concert Booking to Venue Entry**<br><br>- From entering music show audience raffles to purchasing tickets for exclusive concerts and fan meetings held only on BIGC, all in one place!<br>- Enjoy a safe and convenient viewing experience with BIGC Pass, taking you from on-site verification to venue entry without the wait.<br><br>**▶ ON: Exclusive Media Found Only on BIGC**<br><br>- Discover a whole new side of your favorite artists, from backstage stories to waiting room behind-the-scenes footage you won&#39;t find anywhere else!<br>- Play exclusive artist VOD content released only on BIGC ON.<br><br>**▶ SHOP: Limited-Edition K-POP Merchandise &amp; Official Album Store**<br><br>- Browse through special official merchandise and the latest albums available exclusively on BIGC.<br>- Purchase your favorite artist&#39;s latest albums and contribute to the official Hanteo Chart and Circle Chart reflections in real time.<br>- With global shipping supported across over 200 countries, international fans can receive official products quickly and safely.<br><br>**[WE MAXIMIZE THE ARTISTS&#39; VALUE]**<br>BIGC is an all-in-one K-POP enter-tech platform that maximizes the value of artists and provides fans with the ultimate entertainment experience. Download now and start the perfect fandom life with BIGC!",
+      "icon": "https://play-lh.googleusercontent.com/GSOfW33mF4aWA7GuZI46_Lkei5Xrf1a2LRo9L5CTpmUjuW8TX9FxNSlrjEP5SvGOX1wm37VTd_J8FL0p6537",
+      "header_image": "https://play-lh.googleusercontent.com/K-M9GV5GR-L9r3AJ7iw6hIhaPmPevdIxl8c67dQ9GAgak-mJWOONQQm71juowJvrHITZ-Hpjr0m47-oq2g2pMA",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/fwGUVkwWr4rMDGWnD7qRSRhLhpKYfnJd6VV9HpHKNEOrnkcrubv20LRBEUF7J_FzxB18GzZN4foNdbwkjl4LzdQ",
+        "https://play-lh.googleusercontent.com/SdElANyfLO_bJ4z3NyG-NaJXKsWrQERFxF2q7XnM62OrjetCT8Rjm8Su4A1daFe1hwyAAg0Ku-lodPgxfCN7FA",
+        "https://play-lh.googleusercontent.com/JGbbL1ZXun8A2BbQL26s9ltEusrVpmh1LjsijE0GofsN-xhlSQmoqgs9m4EBudKCCFU2NOltCrbPYGN5crYuoQ",
+        "https://play-lh.googleusercontent.com/OaAP0fMBFujhDplGRgpJMvpNDLwcQSw5MN71rUrGy7gU-liyrp5Zl3O7O2DDpY51yLVl_O2wiqpy5c8PcBqKAbQ",
+        "https://play-lh.googleusercontent.com/ky0b_R2vn04IoKfHP3MnsKrIyitSnBThlOnDwuLjCxPiloXvVkV8VoHg3rpsDJJQoYXzERysLvFbvG-5gmDjug",
+        "https://play-lh.googleusercontent.com/cJQEtaV8kXwdNot34rUxstHbVNm5udbn4n-rA-CECZQ5UpQP7x_fKE-niX77r1yZeE0Jk9P0O9glmOkvRvVg",
+        "https://play-lh.googleusercontent.com/2kQAWHq9jaICibLERH6GUPAI_kHezB_RzTFC6RYQoYy1AvEZrsXcLxne7bILcvbhmKFKNEqcAFa0XwjD8YZm",
+        "https://play-lh.googleusercontent.com/-WZwXy5coNGn1BpgiH0gkDlRloxoNRC0tTybyyHf7i-pszNkCTTukcqZtSTls1HNcCMIOxUSC2Kb_5L1n3x07cA",
+        "https://play-lh.googleusercontent.com/5RtzqD4Zgy8cnkIdYTIcCUKDGzbJqLQVVho9LqBSWnobBHVhhGHAlTfhqOaBXnLLApCzfq3u1XUmNazpq_OYEA",
+        "https://play-lh.googleusercontent.com/PvUDzbmqcqhWNA24lPndGlgsRdAxaSimJ-Vedb1eQDlsQH2JcmQMVwQcPyGR8780M39xNs2BmEbAvDp_NcHXLQ",
+        "https://play-lh.googleusercontent.com/kL3T36ZZToR0_w8SUDRiTKYmNIpERTe1rHnI3HKjBPeOO7H1hUC_On-TXbyyCF6qmI82h0wRS_MMT_-TVxRUDMI",
+        "https://play-lh.googleusercontent.com/8ZkU1nEU6ZF1phu0MNOY3viBYBZoEWC4-ksffJ8YF-tOPmZWbJ_BEnRMwE4UyJ0eMbRLtbjQyauSGxdMS3OwpQ",
+        "https://play-lh.googleusercontent.com/Sr3u7sazZ0DDvo-nezJb3-d1v-xlU_Q9VqzL5Tpul8JsZ9XgXYRpiSlsjqfVjf6RB7iciIhrbEdfk3Gzj1bd7Q",
+        "https://play-lh.googleusercontent.com/sELWcQWwzWtUvvYi1nQGzOz8bNEHAElcDUz7VeR-HHsyafoHhe61V87A7X_61kgXEHSTT2owtcjituOcTlsN33Q",
+        "https://play-lh.googleusercontent.com/g7V3DfKvM8kLh9WCtKK2I2Pw4wVJsSg-c86mmQhCiw1JfAqS1JYTxXCQwn656r6_noNBEmvH4gm9OIUq97cdxQ",
+        "https://play-lh.googleusercontent.com/5RtzqD4Zgy8cnkIdYTIcCUKDGzbJqLQVVho9LqBSWnobBHVhhGHAlTfhqOaBXnLLApCzfq3u1XUmNazpq_OYEA",
+        "https://play-lh.googleusercontent.com/PvUDzbmqcqhWNA24lPndGlgsRdAxaSimJ-Vedb1eQDlsQH2JcmQMVwQcPyGR8780M39xNs2BmEbAvDp_NcHXLQ",
+        "https://play-lh.googleusercontent.com/kL3T36ZZToR0_w8SUDRiTKYmNIpERTe1rHnI3HKjBPeOO7H1hUC_On-TXbyyCF6qmI82h0wRS_MMT_-TVxRUDMI",
+        "https://play-lh.googleusercontent.com/8ZkU1nEU6ZF1phu0MNOY3viBYBZoEWC4-ksffJ8YF-tOPmZWbJ_BEnRMwE4UyJ0eMbRLtbjQyauSGxdMS3OwpQ",
+        "https://play-lh.googleusercontent.com/Sr3u7sazZ0DDvo-nezJb3-d1v-xlU_Q9VqzL5Tpul8JsZ9XgXYRpiSlsjqfVjf6RB7iciIhrbEdfk3Gzj1bd7Q",
+        "https://play-lh.googleusercontent.com/sELWcQWwzWtUvvYi1nQGzOz8bNEHAElcDUz7VeR-HHsyafoHhe61V87A7X_61kgXEHSTT2owtcjituOcTlsN33Q"
+      ],
+      "score": 2.0833333,
+      "score_text": "2.1",
+      "installs": "100,000+",
+      "genre": "Entertainment",
+      "content_rating": "Teen",
+      "price": {
+        "price": 0.0,
+        "currency": "USD",
+        "price_text": "Free",
+        "is_free": true
+      },
+      "url": "https://play.google.com/store/apps/details?id=im.bigc.lively"
+    },
+    {
+      "app_id": "musicplayer.hdvideoplayer.backgroundmusic",
+      "title": "Music Player - MP3 & EQ",
+      "developer": "SuperStar Labs",
+      "summary": null,
+      "description": "Stop depending on streaming. Music Player Offline MP3 &amp; EQ puts your entire music library in your hands, no Wi-Fi, no mobile data, no interruptions. <br><br>Whether you&#39;re commuting, traveling, working out, or relaxing at home, this offline music player lets you play your favorite songs anytime, anywhere. Enjoy a powerful music player designed for local files with crystal-clear HD audio, advanced equalizer (EQ) controls, Bass Booster, and a smart music library. <br><br>🎵 <b>Smart Music Library &amp; Playlists</b><br><br>Keep every song perfectly organized with a powerful music library.<br><br>• Browse your music by artist, album, folder, genre or playlist<br>• Quickly find any song with smart search and filters<br>• Create, edit and organize unlimited playlists<br>• Manage your complete offline music collection with ease<br>• Scroll through large libraries instantly<br><br>Whether you have hundreds or thousands of audio files, your player music experience stays fast and organized.<br><br>🎧 <b>MP3 Player, Equalizer &amp; HD Sound</b><br><br>Experience your music with rich, detailed sound quality.<br><br>• Supports MP3, FLAC, WAV, AAC, M4A and many other audio formats<br>• Powerful equalizer (EQ) with customizable presets<br>• Bass Booster for deeper, richer low frequencies<br>• Enhance your music sound quality with advanced audio controls<br>• Enjoy immersive HD sound and crystal-clear HD audio<br>• Optimize sound for headphones, Bluetooth speakers and car audio<br><br>Whether you enjoy rock, pop, hip-hop, classical or podcasts, every audio song sounds its best.<br><br>📲 <b>Offline Music Player</b><br><br>Your music, your way, even without an internet connection. Listen to songs saved on your device during flights, commutes, road trips, workouts, or quiet moments at home. No streaming connection is required to play your local music files.<br><br>Forget about buffering or relying on a stable signal to enjoy the songs you already own. Simply open your offline MP3 music player, choose a track or playlist, and keep listening wherever life takes you. <br><br>🎨 <b>Customize Your Music Player</b><br><br>Personalize every part of your listening experience.<br><br>• Multiple player styles and modern themes<br>• Beautiful color options and customizable layouts<br>• Home screen widgets for instant playback controls<br>• Choose your preferred language in just a few taps<br>• Create personal profiles with avatars and usernames<br><br>Make your favorite music app look exactly the way you want.<br><br>🚗 <b>Drive mode</b><br><br>Designed for safer driving, Drive Mode features larger controls and a simplified interface so you can manage your music with minimal distraction. Skip songs, pause playback or adjust volume quickly while keeping your attention on the road.<br><br>🌟 <b>Smart Features for Everyday Listening</b><br><br>More than just a music player.<br>• Shake your phone to skip songs instantly<br>• Cast music to compatible TVs, speakers and other devices<br>• Built-in video player for music videos and local videos<br>• Picture-in-Picture (PiP) support for multitasking<br>• Smart playback designed for daily use<br><br><br>🎼 <b>The Complete Music Player</b><br><br>Whether you&#39;re looking for an offline music player, a powerful MP3 player, a customizable music app, or an advanced audio player with EQ, Bass Booster, playlists and HD sound, Music Player Offline MP3 &amp; EQ delivers everything you need.<br><br>Enjoy high-quality music playback, organize your library, customize your sound, and take your favorite songs anywhere.<br><br>Download Music Player Offline MP3 &amp; EQ today and experience one of the smartest offline music players for Android.<br><br>If you enjoy music apps like Muzio Player, InShot Music Player, Samsung Music, or other MP3 player apps, you&#39;ll love Music Player Offline MP3 &amp; EQ. Discover a smarter music library, powerful EQ, HD sound, Bass Booster, offline playback, and beautiful customization, all in one app.<br><br>Download Music Player Offline MP3 &amp; EQ today and experience one of the smartest offline music players for Android. Enjoy your music offline with powerful sound, advanced customization, and complete control over every song.",
+      "icon": "https://play-lh.googleusercontent.com/jUFmmj9waAwJ7h9drRuaumzBuQYFnyQUSOV63G4KOBIVo1zIDk_eyRcxvTr3PgX_-wDbRYteGt8O8jEbs5pzdA",
+      "header_image": "https://play-lh.googleusercontent.com/UZoHfc3he2QohnArNugg6nVAeS3589nnb1auRo-Dtbm8MweWGObgYKL5hVk_TsD2buvsvYd6PMTUnXC-AfD0",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/gSasWQE0TP5IxoVdCS2aXf4GaL7E4ps7p0IpWdbeURjHpuRhcnmhArzCTdQJa5cOSBMixJeaMb5njL6WFkJPzis",
+        "https://play-lh.googleusercontent.com/JL7RZzQY56F84wALT5jjyt-T_PHqRM0bVxD56UBZVW9VyvQsQsIODEr4Z2hctB_r2FZtO7O8huJorMpAy7k5ZQ",
+        "https://play-lh.googleusercontent.com/jAsgGZinCHEulLU_PWDwj6MHyE3rk5F67PAFf0djfpc8V7h0wGgw4OQWcTn7BhTjwXtY2G7nASJluY4U7n6uoQ",
+        "https://play-lh.googleusercontent.com/0ac5YGWV3QXMtrUowQGzgIRuwPDatUQwHjGLqS7hLyAPMV7ATqOGXaQzmcHDlSgoPVNfu4XH5vB2esWUQY0b",
+        "https://play-lh.googleusercontent.com/sTNGq0z-92aeCb1rmczyQJBotFV69t1FJVpqO13-EdM6-q0lP6UaUxdF6ZUnoErV5GmHP_Mu_9ef5xb_NW4U-w",
+        "https://play-lh.googleusercontent.com/gSasWQE0TP5IxoVdCS2aXf4GaL7E4ps7p0IpWdbeURjHpuRhcnmhArzCTdQJa5cOSBMixJeaMb5njL6WFkJPzis",
+        "https://play-lh.googleusercontent.com/JL7RZzQY56F84wALT5jjyt-T_PHqRM0bVxD56UBZVW9VyvQsQsIODEr4Z2hctB_r2FZtO7O8huJorMpAy7k5ZQ",
+        "https://play-lh.googleusercontent.com/jAsgGZinCHEulLU_PWDwj6MHyE3rk5F67PAFf0djfpc8V7h0wGgw4OQWcTn7BhTjwXtY2G7nASJluY4U7n6uoQ",
+        "https://play-lh.googleusercontent.com/0ac5YGWV3QXMtrUowQGzgIRuwPDatUQwHjGLqS7hLyAPMV7ATqOGXaQzmcHDlSgoPVNfu4XH5vB2esWUQY0b",
+        "https://play-lh.googleusercontent.com/sTNGq0z-92aeCb1rmczyQJBotFV69t1FJVpqO13-EdM6-q0lP6UaUxdF6ZUnoErV5GmHP_Mu_9ef5xb_NW4U-w",
+        "https://play-lh.googleusercontent.com/gSasWQE0TP5IxoVdCS2aXf4GaL7E4ps7p0IpWdbeURjHpuRhcnmhArzCTdQJa5cOSBMixJeaMb5njL6WFkJPzis",
+        "https://play-lh.googleusercontent.com/JL7RZzQY56F84wALT5jjyt-T_PHqRM0bVxD56UBZVW9VyvQsQsIODEr4Z2hctB_r2FZtO7O8huJorMpAy7k5ZQ",
+        "https://play-lh.googleusercontent.com/jAsgGZinCHEulLU_PWDwj6MHyE3rk5F67PAFf0djfpc8V7h0wGgw4OQWcTn7BhTjwXtY2G7nASJluY4U7n6uoQ",
+        "https://play-lh.googleusercontent.com/0ac5YGWV3QXMtrUowQGzgIRuwPDatUQwHjGLqS7hLyAPMV7ATqOGXaQzmcHDlSgoPVNfu4XH5vB2esWUQY0b",
+        "https://play-lh.googleusercontent.com/sTNGq0z-92aeCb1rmczyQJBotFV69t1FJVpqO13-EdM6-q0lP6UaUxdF6ZUnoErV5GmHP_Mu_9ef5xb_NW4U-w"
+      ],
+      "score": 4.547329,
+      "score_text": "4.5",
+      "installs": "50,000,000+",
+      "genre": "Music & Audio",
+      "content_rating": "Everyone",
+      "price": {
+        "price": 0.0,
+        "currency": "USD",
+        "price_text": "Free",
+        "is_free": true
+      },
+      "url": "https://play.google.com/store/apps/details?id=musicplayer.hdvideoplayer.backgroundmusic"
+    },
+    {
+      "app_id": "com.genius.android",
+      "title": "Genius — Song Lyrics Finder",
+      "developer": "Genius Media Group, Inc.",
+      "summary": null,
+      "description": "Genius is the world’s biggest collection of song lyrics and crowdsourced music knowledge.<br><br>SEARCH MILLIONS OF SONGS<br>Explore trending songs on the Genius charts and find annotated lyrics for your favorite tracks.<br><br>DISCOVER THE MEANING BEHIND YOUR FAVORITE SONG LYRICS<br>Tap highlighted lyrics to read annotations written by verified artists and millions of music fans in the Genius community.<br><br>QUICKLY FIND LYRICS FOR THE MUSIC YOU’RE STREAMING<br>Get notifications to easily access the lyrics for songs currently playing on your favorite music streaming services.*<br><br>IDENTIFY LYRICS FOR SONGS PLAYING AROUND YOU<br>Discover new songs and their lyrics by holding your phone up to the music and tapping the soundwave button.<br><br>JOIN THE GENIUS COMMUNITY<br>Sign up and contribute your music knowledge to your favorite songs, artists, and albums. <br><br><br>*Genius requests the &quot;Notification access&quot; permission only to listen for music. We&#39;ll never access, read, or save your notifications.",
+      "icon": "https://play-lh.googleusercontent.com/P3Qcr71hle0VO9GDQk0BZ4GxAEKiExkQh29kjIrnRhhXD0n2IIgGd4FvFSezIWjkM2EHMVSZ8uNUUXUtQsnFQQ",
+      "header_image": "https://play-lh.googleusercontent.com/NSKusLzr1DMZ8XY98AOfkZPaoKfQvth9GB8ryT_OOMyfKx1wHHHnrkDqBK8s-vgGxjVLyCNL8W_5vRlqwKweSw",
+      "screenshots": [
+        "https://play-lh.googleusercontent.com/kw3DTvUHSf2u6RcrByGTLDF9oV2hHCAZNFR7tUntcleJjhVib4Z1GKPSK2eHZ0kXAyaVKbtoK-FPnxdLqIHq3pE",
+        "https://play-lh.googleusercontent.com/nI__BU56-XEOKNd5_b0BcKYFh78IWQp9oFWRr_WzojPFuh8LZeLBCtbjZPt9lAAT0ScbI1LeNqZi9vCIRaU5hQ",
+        "https://play-lh.googleusercontent.com/1_mwqJZQAAJchR5pZ3TyPj-XVEoxD1pP1FzdNYBEAR8JnKCXMGvJVfPLivLBnMRCIRhpE7zXP8Z3oEnkx6Q2kw",
+        "https://play-lh.googleusercontent.com/StPpMak_K404FBD7EpuXKlSMkrEM_4SsUeocNKPSWEiLIsh-lv-q3E46Ob35U3x8HN6e3C9579MOYh3Ul7QLWA",
+        "https://play-lh.googleusercontent.com/05gp1we2ljCsvLl6XmC6a57TBWSfSYIxgMAa9-v_8-Wpd4YerFXOaILQsruldvcbD82vRf3yQCnUgvS4N7eSycM",
+        "https://play-lh.googleusercontent.com/vv8Dr2HYH-IwmJzy7v5My02VcTz3UJ82B50ACaEmfzqkWpIWBFzDQ14lx3gn8Oym24QzlwwxN_aARSnkrmB4-8Q"
+      ],
+      "score": 3.8367984,
+      "score_text": "3.8",
+      "installs": "10,000,000+",
+      "genre": "Music & Audio",
+      "content_rating": "Teen",
+      "price": {
+        "price": 0.0,
+        "currency": "USD",
+        "price_text": "Free",
+        "is_free": true
+      },
+      "url": "https://play.google.com/store/apps/details?id=com.genius.android"
+    }
+  ]
+}

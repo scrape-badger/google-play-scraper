@@ -1,0 +1,305 @@
+{
+  "result_count": 60,
+  "categories": [
+    {
+      "name": "All apps",
+      "category_id": "APPLICATION",
+      "url": "https://play.google.com/store/apps/category/APPLICATION"
+    },
+    {
+      "name": "Wear OS",
+      "category_id": "ANDROID_WEAR",
+      "url": "https://play.google.com/store/apps/category/ANDROID_WEAR"
+    },
+    {
+      "name": "Art & Design",
+      "category_id": "ART_AND_DESIGN",
+      "url": "https://play.google.com/store/apps/category/ART_AND_DESIGN"
+    },
+    {
+      "name": "Auto & Vehicles",
+      "category_id": "AUTO_AND_VEHICLES",
+      "url": "https://play.google.com/store/apps/category/AUTO_AND_VEHICLES"
+    },
+    {
+      "name": "Beauty",
+      "category_id": "BEAUTY",
+      "url": "https://play.google.com/store/apps/category/BEAUTY"
+    },
+    {
+      "name": "Books & Reference",
+      "category_id": "BOOKS_AND_REFERENCE",
+      "url": "https://play.google.com/store/apps/category/BOOKS_AND_REFERENCE"
+    },
+    {
+      "name": "Business",
+      "category_id": "BUSINESS",
+      "url": "https://play.google.com/store/apps/category/BUSINESS"
+    },
+    {
+      "name": "Comics",
+      "category_id": "COMICS",
+      "url": "https://play.google.com/store/apps/category/COMICS"
+    },
+    {
+      "name": "Communication",
+      "category_id": "COMMUNICATION",
+      "url": "https://play.google.com/store/apps/category/COMMUNICATION"
+    },
+    {
+      "name": "Dating",
+      "category_id": "DATING",
+      "url": "https://play.google.com/store/apps/category/DATING"
+    },
+    {
+      "name": "Education",
+      "category_id": "EDUCATION",
+      "url": "https://play.google.com/store/apps/category/EDUCATION"
+    },
+    {
+      "name": "Entertainment",
+      "category_id": "ENTERTAINMENT",
+      "url": "https://play.google.com/store/apps/category/ENTERTAINMENT"
+    },
+    {
+      "name": "Events",
+      "category_id": "EVENTS",
+      "url": "https://play.google.com/store/apps/category/EVENTS"
+    },
+    {
+      "name": "Finance",
+      "category_id": "FINANCE",
+      "url": "https://play.google.com/store/apps/category/FINANCE"
+    },
+    {
+      "name": "Food & Drink",
+      "category_id": "FOOD_AND_DRINK",
+      "url": "https://play.google.com/store/apps/category/FOOD_AND_DRINK"
+    },
+    {
+      "name": "Health & Fitness",
+      "category_id": "HEALTH_AND_FITNESS",
+      "url": "https://play.google.com/store/apps/category/HEALTH_AND_FITNESS"
+    },
+    {
+      "name": "House & Home",
+      "category_id": "HOUSE_AND_HOME",
+      "url": "https://play.google.com/store/apps/category/HOUSE_AND_HOME"
+    },
+    {
+      "name": "Libraries & Demo",
+      "category_id": "LIBRARIES_AND_DEMO",
+      "url": "https://play.google.com/store/apps/category/LIBRARIES_AND_DEMO"
+    },
+    {
+      "name": "Lifestyle",
+      "category_id": "LIFESTYLE",
+      "url": "https://play.google.com/store/apps/category/LIFESTYLE"
+    },
+    {
+      "name": "Maps & Navigation",
+      "category_id": "MAPS_AND_NAVIGATION",
+      "url": "https://play.google.com/store/apps/category/MAPS_AND_NAVIGATION"
+    },
+    {
+      "name": "Medical",
+      "category_id": "MEDICAL",
+      "url": "https://play.google.com/store/apps/category/MEDICAL"
+    },
+    {
+      "name": "Music & Audio",
+      "category_id": "MUSIC_AND_AUDIO",
+      "url": "https://play.google.com/store/apps/category/MUSIC_AND_AUDIO"
+    },
+    {
+      "name": "News & Magazines",
+      "category_id": "NEWS_AND_MAGAZINES",
+      "url": "https://play.google.com/store/apps/category/NEWS_AND_MAGAZINES"
+    },
+    {
+      "name": "Parenting",
+      "category_id": "PARENTING",
+      "url": "https://play.google.com/store/apps/category/PARENTING"
+    },
+    {
+      "name": "Personalization",
+      "category_id": "PERSONALIZATION",
+      "url": "https://play.google.com/store/apps/category/PERSONALIZATION"
+    },
+    {
+      "name": "Photography",
+      "category_id": "PHOTOGRAPHY",
+      "url": "https://play.google.com/store/apps/category/PHOTOGRAPHY"
+    },
+    {
+      "name": "Productivity",
+      "category_id": "PRODUCTIVITY",
+      "url": "https://play.google.com/store/apps/category/PRODUCTIVITY"
+    },
+    {
+      "name": "Shopping",
+      "category_id": "SHOPPING",
+      "url": "https://play.google.com/store/apps/category/SHOPPING"
+    },
+    {
+      "name": "Social",
+      "category_id": "SOCIAL",
+      "url": "https://play.google.com/store/apps/category/SOCIAL"
+    },
+    {
+      "name": "Sports",
+      "category_id": "SPORTS",
+      "url": "https://play.google.com/store/apps/category/SPORTS"
+    },
+    {
+      "name": "Tools",
+      "category_id": "TOOLS",
+      "url": "https://play.google.com/store/apps/category/TOOLS"
+    },
+    {
+      "name": "Travel & Local",
+      "category_id": "TRAVEL_AND_LOCAL",
+      "url": "https://play.google.com/store/apps/category/TRAVEL_AND_LOCAL"
+    },
+    {
+      "name": "Video Players & Editors",
+      "category_id": "VIDEO_PLAYERS",
+      "url": "https://play.google.com/store/apps/category/VIDEO_PLAYERS"
+    },
+    {
+      "name": "Watch Faces",
+      "category_id": "WATCH_FACE",
+      "url": "https://play.google.com/store/apps/category/WATCH_FACE"
+    },
+    {
+      "name": "Weather",
+      "category_id": "WEATHER",
+      "url": "https://play.google.com/store/apps/category/WEATHER"
+    },
+    {
+      "name": "All games",
+      "category_id": "GAME",
+      "url": "https://play.google.com/store/apps/category/GAME"
+    },
+    {
+      "name": "Action",
+      "category_id": "GAME_ACTION",
+      "url": "https://play.google.com/store/apps/category/GAME_ACTION"
+    },
+    {
+      "name": "Adventure",
+      "category_id": "GAME_ADVENTURE",
+      "url": "https://play.google.com/store/apps/category/GAME_ADVENTURE"
+    },
+    {
+      "name": "Arcade",
+      "category_id": "GAME_ARCADE",
+      "url": "https://play.google.com/store/apps/category/GAME_ARCADE"
+    },
+    {
+      "name": "Board",
+      "category_id": "GAME_BOARD",
+      "url": "https://play.google.com/store/apps/category/GAME_BOARD"
+    },
+    {
+      "name": "Card",
+      "category_id": "GAME_CARD",
+      "url": "https://play.google.com/store/apps/category/GAME_CARD"
+    },
+    {
+      "name": "Casino",
+      "category_id": "GAME_CASINO",
+      "url": "https://play.google.com/store/apps/category/GAME_CASINO"
+    },
+    {
+      "name": "Casual",
+      "category_id": "GAME_CASUAL",
+      "url": "https://play.google.com/store/apps/category/GAME_CASUAL"
+    },
+    {
+      "name": "Educational",
+      "category_id": "GAME_EDUCATIONAL",
+      "url": "https://play.google.com/store/apps/category/GAME_EDUCATIONAL"
+    },
+    {
+      "name": "Music",
+      "category_id": "GAME_MUSIC",
+      "url": "https://play.google.com/store/apps/category/GAME_MUSIC"
+    },
+    {
+      "name": "Puzzle",
+      "category_id": "GAME_PUZZLE",
+      "url": "https://play.google.com/store/apps/category/GAME_PUZZLE"
+    },
+    {
+      "name": "Racing",
+      "category_id": "GAME_RACING",
+      "url": "https://play.google.com/store/apps/category/GAME_RACING"
+    },
+    {
+      "name": "Role Playing",
+      "category_id": "GAME_ROLE_PLAYING",
+      "url": "https://play.google.com/store/apps/category/GAME_ROLE_PLAYING"
+    },
+    {
+      "name": "Simulation",
+      "category_id": "GAME_SIMULATION",
+      "url": "https://play.google.com/store/apps/category/GAME_SIMULATION"
+    },
+    {
+      "name": "Sports",
+      "category_id": "GAME_SPORTS",
+      "url": "https://play.google.com/store/apps/category/GAME_SPORTS"
+    },
+    {
+      "name": "Strategy",
+      "category_id": "GAME_STRATEGY",
+      "url": "https://play.google.com/store/apps/category/GAME_STRATEGY"
+    },
+    {
+      "name": "Trivia",
+      "category_id": "GAME_TRIVIA",
+      "url": "https://play.google.com/store/apps/category/GAME_TRIVIA"
+    },
+    {
+      "name": "Word",
+      "category_id": "GAME_WORD",
+      "url": "https://play.google.com/store/apps/category/GAME_WORD"
+    },
+    {
+      "name": "Family",
+      "category_id": "FAMILY",
+      "url": "https://play.google.com/store/apps/category/FAMILY"
+    },
+    {
+      "name": "Family Action",
+      "category_id": "FAMILY_ACTION",
+      "url": "https://play.google.com/store/apps/category/FAMILY_ACTION"
+    },
+    {
+      "name": "Family Brain Games",
+      "category_id": "FAMILY_BRAINGAMES",
+      "url": "https://play.google.com/store/apps/category/FAMILY_BRAINGAMES"
+    },
+    {
+      "name": "Family Create",
+      "category_id": "FAMILY_CREATE",
+      "url": "https://play.google.com/store/apps/category/FAMILY_CREATE"
+    },
+    {
+      "name": "Family Education",
+      "category_id": "FAMILY_EDUCATION",
+      "url": "https://play.google.com/store/apps/category/FAMILY_EDUCATION"
+    },
+    {
+      "name": "Family Music & Video",
+      "category_id": "FAMILY_MUSICVIDEO",
+      "url": "https://play.google.com/store/apps/category/FAMILY_MUSICVIDEO"
+    },
+    {
+      "name": "Family Pretend Play",
+      "category_id": "FAMILY_PRETEND",
+      "url": "https://play.google.com/store/apps/category/FAMILY_PRETEND"
+    }
+  ]
+}
