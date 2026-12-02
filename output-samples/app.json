@@ -6,7 +6,7 @@
   "summary": "Listen to songs, play podcasts, create playlists and discover music you'll love",
   "developer": {
     "name": "Spotify AB",
-    "developer_id": "6523013212965523194",
+    "developer_id": "Spotify AB",
     "url": "https://play.google.com/store/apps/developer?id=Spotify+AB",
     "email": "support@spotify.com",
     "website": "https://www.spotify.com",
@@ -15,16 +15,16 @@
     "legal_name": "Spotify AB",
     "legal_email": "support@spotify.com"
   },
-  "score": 4.348994,
+  "score": 4.349024,
   "score_text": "4.3",
-  "ratings": 36709370,
-  "reviews": 1859857,
+  "ratings": 36709750,
+  "reviews": 1859860,
   "histogram": {
-    "one_star": 3737103,
-    "two_star": 1071540,
-    "three_star": 1314166,
-    "four_star": 3106619,
-    "five_star": 27479918
+    "one_star": 3736831,
+    "two_star": 1071618,
+    "three_star": 1314103,
+    "four_star": 3106749,
+    "five_star": 27480427
   },
   "installs": "1,000,000,000+",
   "installs_short": "1B+",
@@ -100,9 +100,9 @@
   "released_at": "2014-05-27T13:12:17Z",
   "updated_utc": 1796031576.0,
   "updated_at": "2026-11-30T09:39:36Z",
-  "version": null,
+  "version": "Varies with device",
   "android_version": null,
-  "android_version_text": null,
+  "android_version_text": "Varies with device",
   "recent_changes": "We’re always making changes and improvements to Spotify. To make sure you don’t miss a thing, just keep your Updates turned on.",
   "privacy_policy": "https://www.spotify.com/legal/privacy-policy/",
   "data_safety": [
@@ -222,7 +222,7 @@
       ]
     }
   ],
-  "similar_apps_url": "https://play.google.com/store/apps/collection/cluster?gsr=SmZqLEpoTElUK2pCdkJERGpRdUNmZjFNNXBvKzNKVHlGLzRlZjh6b29lRTRXcVk9sgIyChUKEWNvbS5zcG90aWZ5Lm11c2ljEAcSFwgBEhM2NTIzMDEzMjEyOTY1NTIzMTk0GACwEgA%3D:S:ANO1ljKaD_EbtY4xArGjIThZD7bsC14J5A",
+  "similar_apps_url": "https://play.google.com/store/apps/collection/cluster?gsr=SmZqLHczRDdncThQanJlYVRYQS9tRWxqZWtrWlhUVmJVUHBqd3JkMnlvK1FqaTA9sgIyChUKEWNvbS5zcG90aWZ5Lm11c2ljEAcSFwgBEhM2NTIzMDEzMjEyOTY1NTIzMTk0GACwEgA%3D:S:ANO1ljISgVnE0Xguf15priB5-9pPc4UVLg",
   "similar_apps": [
     {
       "app_id": "com.spotify.tv.android",
@@ -441,7 +441,7 @@
         "https://play-lh.googleusercontent.com/ooWmhaTOJott5EhLeaSVNk4xFVqOy_Q-OobU7M9STXMipI9OkFdQCjqeZIeAW2glcy9SdPqVpkiQaqX1tFHWdjA",
         "https://play-lh.googleusercontent.com/mAbA3h6l1OYQ9V-CYCvG5n39AgMn8mc_Xny5eHZPe5DEWzu2zeGg4Nvg4gGBIiK6T914bOlQHPx4muLITnP7gA"
       ],
-      "score": 4.435444,
+      "score": 4.435305,
       "score_text": "4.4",
       "installs": "5,000,000,000+",
       "genre": "Music & Audio",
@@ -479,7 +479,7 @@
         "https://play-lh.googleusercontent.com/jLO4JFdVQUn8fIqKPEngawThHjoPXN0K1VxFnMVRY3a9JizWkBIkUUk9jfrruItt2mhaNUhlSMIgEX0JQ6Jdqw",
         "https://play-lh.googleusercontent.com/tZwKHr3vB8_s1156z10bZy2gTP-yd9ANW5budM-7eSGLQ_h_CKnWTaSow07C1qzexJYXxEEEdKlWPbe5FdSOIg"
       ],
-      "score": 4.21672,
+      "score": 4.2168465,
       "score_text": "4.2",
       "installs": "500,000,000+",
       "genre": "Entertainment",
@@ -533,7 +533,7 @@
         "https://play-lh.googleusercontent.com/Rg6ALKVdM4cVx4WMl3kZRQu8PDXXnyfjyFlJkR5tNHJkgOsqKZ4Wv0KSslgzg23BVG3_p5AwvVVg3ZWVqRyH",
         "https://play-lh.googleusercontent.com/Q9H6OaQHG7fqiCJnyQstwuRTwKcLhzXYyvQtYhCYlMSPoeK0wuwx9J5jeQrcNkRvAe4wirQJ-YV1Xx4nCcLSZwU"
       ],
-      "score": 3.889157,
+      "score": 3.889064,
       "score_text": "3.9",
       "installs": "100,000,000+",
       "genre": "Music & Audio",
